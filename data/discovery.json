@@ -1,5 +1,104 @@
 [
   {
+    "id": "1a33eceb84b10ed0e10d0086",
+    "title": "AWS Introduces Trainium3 UltraServers for High-Density AI Workloads - Techerati",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWkxwdTg5Y1hQd3FLQTNJYVh0LVZsN1pxSmRRMFR5U0hnUjNVRUMzWlVJaHZqLWhHcnVTTE1qeTAwRzM4RUMxR3ZuODVSY1J2UmxTVHpJZktmRFAtR0dMOHE4V2dMUFFVOG9sb1hCdkhlMGVwa0lSRUwydnJmOS1lOVdubUNjQjA5clR4cFZzTE0zV0NNTnBJS1JQbktuSG9Wa2t1Y3N3?oc=5",
+    "source": "Techerati",
+    "published": "Fri, 05 Dec 2025 08:00:00 GMT",
+    "discovered_at": "2026-11-28T20:18:10.742727+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "03543ad530437c4d94c37f3b",
+    "title": "Driving Down The AI System Roadmap With Nvidia - The Next Platform",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSERSU3FzSDhxYkU3RnA3NHB2T3JoQ2xDVDd1emMtaXk4RWNqN1B5dy1yc0xWX2RLamh6Vm9uWTZpQVg5cTVLTVRpZnhERW94LWVFZ3NRdWRLbGJtX3A0R3NYSWVDeUt3VFpCMnZONllCT0E1UjBBZTN1ZldkNG10QmhVX3llYVhSSVM3bC1UTEVHSVNRZ2JJS1FVMlpOa1pKOHlhSg?oc=5",
+    "source": "The Next Platform",
+    "published": "Thu, 19 Mar 2026 07:00:00 GMT",
+    "discovered_at": "2026-11-28T20:18:07.353994+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "7b8d18a0947a8af055318ee5",
+    "title": "Nvidia Blackwell chips found in Shanghai data center tied to Alice Huang - Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV1RyRGxodF9HWm5JVnZVMk9WSFlrc3BacVg1bVVqUzZLZWhJY0VrYzdWYV9IbFo2c2xtWWFFeTc1VmpDVEFIdDFucWhBT1c4NVdLOWZKRHBDS2pIN2FtZ205eWlzNHdPUjluMjZ6ZVhLRjl3YmtITm9rSU5fdG9GNEw0V0g1dUdQdWxGTks4dzlRd0taVkRxV09NcWRaQkRKMk9OQlluQnBvNERBT1lXWlFiZ2hURzh4XzRZbWR0cVpmWTZYMHNFQw?oc=5",
+    "source": "Investing.com",
+    "published": "Fri, 27 Nov 2026 12:19:18 GMT",
+    "discovered_at": "2026-11-28T20:18:01.465478+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a63e0943600679429ca460f9",
+    "title": "Jensen Huang Said Nvidia's Blackwell Racks Were Too Big to Smuggle. One Just Turned Up in Shanghai - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3Y2eDdiTDdORzZrckFsT2Rzd0FORmpiUV9XSW9aLU1lYkFheDJMSFlQQWpaTFRTU1lBbEhsUzgtYjlSZFdqM3ZMVHgyaF9raUlmMmNhUjFXVVE2YmdQcTJRVnlTQUo5RjdTMS0wVnNXb1pVTldDLW01enZoc0hPX0dLTy0wNnl2bXoxc0p0dXBNZFlCWUxhMVVHWGtMajMw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Fri, 27 Nov 2026 15:00:16 GMT",
+    "discovered_at": "2026-11-28T20:18:01.465411+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "e616dec0ee4aea142ba45972",
+    "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang - Tom's Hardware",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5",
+    "source": "Tom's Hardware",
+    "published": "Sat, 28 Nov 2026 15:22:32 GMT",
+    "discovered_at": "2026-11-28T20:18:01.465289+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "597b99eee3eb50aec7b232b5",
+    "title": "Nvidia’s Blackwell Chips Reach China Despite US Restrictions; 1,500-Kg Server Rack Emerges as Key Evidence of Smuggling - The420",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVzQxbGhaMFYxRXdwaWVPOVI3X3F0dE1XUGROR0Z1MGRHQ29LY1Fxazl2X1BLQzFETU96enhYYWFJUG9XQVJydUw0V05UWXgyNGwtcEE0MV81WE5PTklzMWJYREZNM3dVYWx0OXE5SDRCV0JkOVFCU184MTd1YmF5MFVITXFOeTVwMkFTT0RvQWdRNEptaVZxSFgzTk1UbkpocjczRWR5LUJNM0lzOVBJclE1YWdQVkFzMEZCS2dDbklOTTJUSnZFRTRqb0NxWG52?oc=5",
+    "source": "The420",
+    "published": "Sat, 28 Nov 2026 17:20:15 GMT",
+    "discovered_at": "2026-11-28T20:18:01.465244+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "74a90a07d89587f389cae588",
+    "title": "The RX 9070 remains my pick for best graphics card, but it's not looking good for prices - PC Gamer",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEc3BBTUJkWng5dF84clQ1VlpKTTQzU3E5NU9tbWgxc2lEQmlUWUtRVE1qaVdjUXFraGtQblVOeFJUQ0pmd0tBdXhtQkNOM1FyUVZ1UGFHWFJidG1s?oc=5",
+    "source": "PC Gamer",
+    "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+    "discovered_at": "2026-11-28T20:18:01.054290+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "26fc36165897b855d10dd0e8",
+    "title": "MediaTek launches Dimensity 9600 Pro flagship mobile chip using TSMC's 2nm technology - electronics.economictimes.indiatimes.com",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMW50SVh2amtsYjJJcGNvOXZZQVE1ZGtBaFNPeFA5NUJ3Z0Q4WmZnLThmMHNxT2k2N0YzWEdPbk15MG5OZTN2WVpTNU5KYjctd1FWdmhLVndoSXJ1ZVh3UUdkUlduakxXenNQaGp5VWF0ZDJfVWxtTmY5Q1hlODE3MllvNjRhZm9aR3RpZDJWNnhaNDRVOHpGdjAwQUNRdTRSeVMweXNHS0E0ZmZ5LWZZcVUwT0h5UFFjMUoxM0htenhiQWJIdlg3OHBlZ08wNVRkVmNKdkhTQjAtSWhKLWxGVDdQU1BhMnVKM216Yk0xVlNDWWxoOXfSAfsBQVVfeXFMTTk2ZFhYdHdCaTE2LTNzTEF4R1VQakoySDZRdENSQ3E3UnFmUmh4OG5fX2dWSi1EX1Q2bGg3cHF5Ym5hd2xSVDlYRnNMbXJVb2xOdzFNQTZ6cXI3VGFJU3FYZFBjd08zRW1uY3RfWlRMVGptTFBkZ3FpZ2dDOVk3b2RhakVIc0JZRkJmSWswTjRiSmV1SHZyU0ZtSE01MFhBbVVYeGFCS0VtbkdDWXA2NXkzQWM2Vk5mcERlM0JhenZ5T3ZkSURRMzhNWkFmZXc3MzJreE5TWllVU1NXT3JTeV9kUS1lZW01UmltVzVEbVFrTWUzMVZDZ1NCNFE?oc=5",
+    "source": "electronics.economictimes.indiatimes.com",
+    "published": "Wed, 16 Sep 2026 07:00:00 GMT",
+    "discovered_at": "2026-11-28T20:17:59.497333+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "ddf2359c51ca23091c5361f7",
+    "title": "Intel's entry-level 'Wildcat Lake' Core 3 305 CPU spotted on PassMark - TweakTown",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1RzdDNRYk0wNTZwcWtLTjhleHlERTItQnpRMndKMDE5RjEwX3ZyRkZPNmhGbkNUNU9iRXdtdXN4bVlHa3d2MEFkZEVTRzhQTElkYzJxRXNsNkJTcmMzSXlSNV8xclJjVVRkZG1tYjJKR0ZXRUxUa05JOGhORlF0bm4xNjR5UVo4NjBqbUltNXl5TzBzSHhLM2hDajBDRHA2VlpIRGctZ281Y0dSWHA5WEVfTWxjdw?oc=5",
+    "source": "TweakTown",
+    "published": "Sun, 31 May 2026 07:00:00 GMT",
+    "discovered_at": "2026-11-28T20:17:57.419426+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "bdd25d5185622e6e3387e892",
     "title": "Hot Chips 2026: Architectures for the Agentic Computing Era - Medium",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnNfZE8yX0ZNZlU0YVB5cU5Jd0RBLTFoQ19rQzl5UTNKRUEyai1GbGNVZmZGVjdOR3ZvcHdMUXpKTDE3ZlpIbEVJZm1JbjJ6UGcyWGMwZXhNN0V1UmFUNXJqSnc3SjBZZFB5X0RreVEtOVBwT3lFcHNkREhIZGJzdXM1NVA4MnQ5NDY2Y1phVzFYQzlreEwteFJoNTExcE5wTjNTVXdSQQ?oc=5",
