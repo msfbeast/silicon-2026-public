@@ -1,5 +1,104 @@
 [
   {
+    "id": "07eff4ce23ed5de5bff41e70",
+    "title": "GPU vs CPU: Why a $107.6B GPU Quarter Still Needs CPUs - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTE8wVmxBcU50NzBPSXlFdGpsY240QTU1dG5JdnU0aHUwM09Zc1dWbEZfeS03eXdJenk2Nm12djZXODhxd3RfNXV1OXBtRy05QVRLdHE3YV9SQnhITkEzRWx3R3ZGM3lDRmF4ZXRtb01WendUcjAzVy1XckJKeGNoS3VDMENKWWNsRTF1dzliSTd4TTFtTGVYT2ctcw?oc=5",
+    "source": "shattered.io",
+    "published": "Sun, 29 Nov 2026 05:05:09 GMT",
+    "discovered_at": "2026-11-29T07:40:38.981577+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "5c3a7eee53d02677b40d86f9",
+    "title": "NextSilicon Arbel RISC-V CPU Shown at SC26 - ServeTheHome",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Qa284OVNwTFJ0T21pWG4xZlUwN0M0RC1TaU5XcDRiSzF2S0NLdVp6LTRXMDFLdW9hb1hTZlZLbTJ6RXZwVEJGazFLdWhrZ3c5Qko4azhkNmprTlQwelFXYl95dmVJWVhNXy15aGxnajItb2RBRHhVUGF3OHk?oc=5",
+    "source": "ServeTheHome",
+    "published": "Sat, 28 Nov 2026 20:52:48 GMT",
+    "discovered_at": "2026-11-29T07:40:35.363820+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "880610d3c8ef22acad390713",
+    "title": "Nvidia Blackwell chips found in Shanghai data center tied to Alice Huang - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMnpESnNmc1FTdTFGOWc5OXBaYTJvQ056OFhqOVhBV0x6T25aZVhobUF4bDRHZzJTRE5GdHRyVmNlSmRoaDQtQkRZbENtbHZfSjRST1gxWXBONkNYVmE0aThieERKRXZGZ3JiajNySExTUjJkMDhNZW1SZGRfdngzUFJ1OVhaYXZLLWVNSmVpRk14T3RRQUg0bnBUdkJmNkZwMGpv?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Fri, 27 Nov 2026 12:40:08 GMT",
+    "discovered_at": "2026-11-29T07:40:33.341107+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "21c18a323266b8a7f58cffcd",
+    "title": "SpaceX Reportedly Slashes Some Nvidia Chip Rents — AI Researcher Sees Musk’s Edge In A GPU Glut - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOHNVMFE0WlljNEVzcG5od2kyeHB4UGRFOHhVZXFFRl9QMUVnSi11RjNiUnFWdzZXTUhsX09udGZzYzlINDJNcVJuSjVaMUJDM24waTNLQ0YtbkNZUFRnMEVXY3pqbjIwUU9OQmVYVGpMbFBON3F5cWptVjc1ZzF3NnRfa0lDRTAyQVFMSUpBODZTTU91M2FHazVzbk52aFJlaWpJR1hTTkFkbldsQVVGQnotNHNhaGUwZlF3TGprVXlYcVp6WlRtSUJRYVlzQzlXM1FNdUxxa0xJQzdkdlFCd1NiZldXSlBi?oc=5",
+    "source": "TradingView",
+    "published": "Wed, 25 Nov 2026 21:32:00 GMT",
+    "discovered_at": "2026-11-29T07:40:33.341090+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "434c7c35a72e98dfd1a5b1af",
+    "title": "Nomura cuts Nvidia’s 2026 Rubin chip forecast, raises 2027 outlook on SpaceX demand - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tNDZGMTh4RGNFR09lZ2N3SXdFN3h3SjBhQnlSbUMwdWpCdVZ4elQyUndscmtvYmdqNVh1WDBwYWtxekVreGhKalBJY2h2ZHhUV29PdDU1dmNuX0ZzdjNXQ1UzQmx3elFuZzZndy1MeVF0amxo?oc=5",
+    "source": "Crypto Briefing",
+    "published": "Sun, 29 Nov 2026 01:50:54 GMT",
+    "discovered_at": "2026-11-29T07:40:33.341017+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "b603d679eae7effe3e8c2c7c",
+    "title": "The AI GPU Paradox: Nvidia, AMD and Intel Diverge on Supercomputing Strategy - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMVnVYaU1zcWJqWnRETjdrVEkzT3lwTDJpamU0MW5ySTI4MTI1ZjlwUDZuYjRiOUlZZlNtajE5My0tdENvY0d4TTd5MlBIMmlneWJRaGZtbTJydzN1NDk4WENWNno1VHZsdW1Kd2hZTl9HQTQ0T2c?oc=5",
+    "source": "BigGo Finance",
+    "published": "Sat, 28 Nov 2026 22:35:00 GMT",
+    "discovered_at": "2026-11-29T07:40:33.340977+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "ae705aa3f57666a77d297d77",
+    "title": "Nvidia Blackwell tech used at China site tied to Alice Huang - The Japan Times",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQem1QU0RGTHluaXlmOHY0ZkIyamxlOTlUM3BfNmtKcjFGaDBkckV2RmM4ZlA5blJMNmo2NVlTUlFnUUlhNEtLU050QUxOdEoySHRxXzhXalh3RUpJZG1yelV6VnVZb3Q0V0ZaLWNrSlZPT3lUaG1ibkJKSzJJOTFuWjFzUTVXQW1yQjBoM0ViaWs0LUdCREU5cVd3?oc=5",
+    "source": "The Japan Times",
+    "published": "Sun, 29 Nov 2026 00:56:00 GMT",
+    "discovered_at": "2026-11-29T07:40:33.340927+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "ea248ae4b699e254f422b7f3",
+    "title": "Intel Nova Lake presentation leak shows a Q1 2027 release target - Club386",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRlBuNjhaX1hFa1ZNT0gyeTAyQm9hSmdBOGdBTkItRFU4YlJESW83Sy1uZnlxaTAzd3dPU1JobzVseEZWTHh5WklCemM0ZHV4TzFCT010OHJUNzk4TmR3RjVXOW5aQldFdUhMRGdwM1RZYnlxNk05bFVZbDRRLU5TLWs3aEsyYnJNeXRGeTduMkM?oc=5",
+    "source": "Club386",
+    "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+    "discovered_at": "2026-11-29T07:40:31.769172+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "db6d22554ea6cc1bc5986742",
+    "title": "Intel Panther Lake R spotted in a Linux patch, intended for 'harsh environments' - TweakTown",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS19UTTN3OVpieklneVk5U241OHFranFSTkM3RWJYd2ZJWk9Zd2wtUTRsckpVQVJVTXdPTEJ0dHE2a0g3bjdBQTJWckluY2ZlS2VRMGE1b0Y5STZuZWdlamlPM1Q4TUx5TGpiS3pzX0VEeW9SZXNGdnVidklMNi14ZlQydXB6eXZWVDJmQlRNLVUtbGtNRmpfSGRZb0RDTGYyVXhaNVhhM3pWaEZ4UndvUTIxcWhnRFlqS2NtS1ZMdGI1V04y?oc=5",
+    "source": "TweakTown",
+    "published": "Sat, 16 May 2026 07:00:00 GMT",
+    "discovered_at": "2026-11-29T07:40:28.870999+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "1a33eceb84b10ed0e10d0086",
     "title": "AWS Introduces Trainium3 UltraServers for High-Density AI Workloads - Techerati",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWkxwdTg5Y1hQd3FLQTNJYVh0LVZsN1pxSmRRMFR5U0hnUjNVRUMzWlVJaHZqLWhHcnVTTE1qeTAwRzM4RUMxR3ZuODVSY1J2UmxTVHpJZktmRFAtR0dMOHE4V2dMUFFVOG9sb1hCdkhlMGVwa0lSRUwydnJmOS1lOVdubUNjQjA5clR4cFZzTE0zV0NNTnBJS1JQbktuSG9Wa2t1Y3N3?oc=5",
