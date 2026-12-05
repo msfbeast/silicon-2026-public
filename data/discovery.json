@@ -1,5 +1,115 @@
 [
   {
+    "id": "a25816dba8a9799d7d9cca1a",
+    "title": "Arm AGI CPU vs AMD EPYC: The $10B/GW Capex Fight [2026] - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zV0xiUTJwRVEzZmZnVW50N25PdHhvdFRXNE1CdXQtMEhsZ05pZ1ZKeXlTYVhsb0lzZkxyZE1pdTlHX0h4TTZEdC1iQ3puclFVakdEUnhQb1pFVDZNSUVDVjJ0NjRIdVQyOHV0TGJtSGYtTUFMU2c?oc=5",
+    "source": "shattered.io",
+    "published": "Fri, 25 Sep 2026 06:49:53 GMT",
+    "discovered_at": "2026-12-05T20:41:08.776498+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "c8b434f27630c40b1f00d037",
+    "title": "Huawei AI Accelerator Roadmap Highlights Ascend 960DT & Ascend 980, Starting In Q1 2027; Up To 384GB Memory, 38.4TB/s Bandwidth To Outpace NVIDIA Rubin - Wccftech",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVDlBUzAwbzY4dkR3b1RyMXYya3FnVldlZEJCbGx0SnlaZ282QmxaYlBERVFrcXhJY1Q4VWNPWGI5cUJfNXdwb0RBalV2ZzZVcDRLeVRHSWI2bEpUd2xuVWVPd1kyWE9iMWZmQm94TmplUmlic1lhNkVzcGRqaUNZUEJ2YlY1aVlYcl9KQXJsWdIBjwFBVV95cUxPVDlBUzAwbzY4dkR3b1RyMXYya3FnVldlZEJCbGx0SnlaZ282QmxaYlBERVFrcXhJY1Q4VWNPWGI5cUJfNXdwb0RBalV2ZzZVcDRLeVRHSWI2bEpUd2xuVWVPd1kyWE9iMWZmQm94TmplUmlic1lhNkVzcGRqaUNZUEJ2YlY1aVlYcl9KQXJsWQ?oc=5",
+    "source": "Wccftech",
+    "published": "Sat, 05 Dec 2026 08:59:00 GMT",
+    "discovered_at": "2026-12-05T20:41:07.323379+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a2288f9607751d194cf3dd1d",
+    "title": "Huawei AI Accelerator Roadmap Highlights Ascend 960DT & Ascend 980, Starting In Q1 2027; Up To 384GB Memory, 38.4TB/s Bandwidth To Outpace NVIDIA Rubin - Wccftech",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUFkYlRheXlROExxVVBtdjVZMi1MYjVEcFc4TDlCNmxhd0t2dFdieXJLM1VWNjNudkhEdU9XdXltajg1RDRuOVdRS0JQc0k2YjVXTENpdEFaN0cyWnF0X09OVWp3cnhPQXRNWllrYVRzdlhsUTc5TDJGQnVXbHZraHV3TTQxaU1naUHSAY8BQVVfeXFMT1Q5QVMwMG82OHZEd29UcjF2MmtxZ1ZXZWRCQmxsdEp5WmdvNkJsWmJQREVRa3F4SWNUOFVjT1hiOXFCXzV3cG9EQWpVdmc2VXA0S3lUR0liNmxKVHdsblVlT3dZMlhPYjFmZkJveE5qZVJpYnNZYTZFc3BkamlDWVBCdmJWNWlZWHJfSkFybFk?oc=5",
+    "source": "Wccftech",
+    "published": "Sat, 05 Dec 2026 08:59:21 GMT",
+    "discovered_at": "2026-12-05T20:41:02.817426+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "924eb92b3b134fb1bf8ffccb",
+    "title": "Intel Arc Pro B65 Super: Battlemage with 32 GB GDDR6, higher GPU clock and up to 30 percent more power budget - igor´sLAB",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN00xMWVxR0t3UUwxYUJrOGFkN2p5SjlSOUR5aFhXMng5SVk4SHJQNWpsUWR2a0JGbkhmN0xwZl9JTnhyd1kyREVhVlhfUlNKMFBPTW1wUnEtVjhVOXBjTEo3bUtrSnFtQ0lIR3hHUUgtV0FNOVhrak90Sl9kS2p3YXhkWTg1STNwelgya0Jpc0dmb1k1aDVaak4yWGV3NEhlUUxWdHhKNVZIdjBm?oc=5",
+    "source": "igor´sLAB",
+    "published": "Sat, 05 Dec 2026 05:00:00 GMT",
+    "discovered_at": "2026-12-05T20:41:02.147324+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "134604bee1e05c23a9b4745b",
+    "title": "Nvidia RTX Spark arrives in India: AI laptops from ₹2,99,399, compact desktops from ₹3,89,999 - Sportskeeda Tech",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOW1QdjczeHd4cG1jNGR6QmhBdVNqZFZyWl9xMTFEUFZabzBnSE1vbVRjVlJPb3d3Yk85eWY0aldYbmxqeEdGVjlrR3JtMWtIQS1iT0s5NUhPV3Vzd3Z2MExBYzJDR0sxM2RRRTlwb2lwOGhFblFkQlRXQnlUWnFwMHhfYTUxMFlBWlRZOWZsWXdxVUVlS21mTmN5Q2JTeE5rS0ZNU2lFTjBVYWE4ZHh0V004ajJaeTVudHc?oc=5",
+    "source": "Sportskeeda Tech",
+    "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-05T20:40:58.731245+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "222052afa6b0d4fd24305730",
+    "title": "Intel Panther Lake And Wildcat Lake Chips Land On Maxsun MoDT Motherboards Built For NAS Builds, With Up To 128 GB Of DDR5-7200 Memory - Wccftech",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2tsNXpSTk1BNHFENWFxSE5RLUpDWk1UQjl3NzQ4U1Zad2wyRjZnWVp4WFpBNTRHZGYzbTlCTkZRc2QzRDlxZThMLXdsQnJrVUNHNGQtMmVpeXFHMUpFUW84VmFRZ2RsUllWYUpsTEhtLVRCdXk5Zk05eF94blJjTGZjUll5YWFwTWVpdU5xSUpxNUpMN0UzVm55VUJScW5nZ21RWnA5M0TSAa4BQVVfeXFMT3lRRjBBZG52WDlzZHZmSWVUWEM5OVFneFAxSTFWMThZQnFKVm9CM3d1eWh3T1EwNVpaMEY2M2tRMzlBU1BSSVFHNkVvaW04RlhSS3BUeGtkMWRCTXlHNFZNLWlXbGpUMjdOZkdDcVV0YkFmNGx4aF9VakFUaldQYlp1VWlyeUFzMTVHZVRCTDhuUkMzUi1NaGs3VEc3UlNwdFIwV3V6MXp4ejVwYzBB?oc=5",
+    "source": "Wccftech",
+    "published": "Sat, 07 Nov 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-05T20:40:57.744328+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "6c000885ecb749c9e4de954b",
+    "title": "Exynos 2700 vs Snapdragon 8 Elite Gen 6: Early Benchmarks Look Promising for Samsung - SammyGuru",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSHdaeVhQNThVeVc0a2h6SmVBVG10YkdjbGpSUDRFLWxVWVQwWFQ0NUt1bGpBblNoVlVzUFp0YmdqaUhFd2JMN2dFSWJWQVBlbDNrTmVFQ3FKa2IxSWs0SzJWY1dJMTV4bDg4MGJiZGlrLXBGcjNZcHEyZndNSGVlaVNHNWlNSTA?oc=5",
+    "source": "SammyGuru",
+    "published": "Tue, 01 Dec 2026 12:10:05 GMT",
+    "discovered_at": "2026-12-05T20:40:55.241651+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "6e128decfc457122ecd192a8",
+    "title": "iQOO 16 Dual-Chip Setup Confirmed for India, Pairs Snapdragon 8 Elite Extreme Gen 6 With Q4 Gaming Chip - Gizbot",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMzFSdVR4SmxfeXhzUFltTmZFdkV6MFMtYUZoeXNWS0hrMDdybHZtNjlnVkM1ckZSX2JfN3dwS01GWmZIbmo0cEtaQmtvNlJlZzlQdEEzdjVRdWxOdVAtOHlBUmt4ZUhLcEFxQVkxMFdhSzVtQmc5VWNFcjkyUVVlZVctWlJHSUlCc0hveGp1Q3QxSzZGVkc2bFhlT3haMDNDcnoxMTFSWnBiNWlvV0VNUU05YXo4RnRiM2xnTGVUa1JRUHZ2ckRmVVRNZ29vZmNyWm0xOA?oc=5",
+    "source": "Gizbot",
+    "published": "Wed, 02 Dec 2026 08:40:13 GMT",
+    "discovered_at": "2026-12-05T20:40:55.241617+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "8fed659ba9fb64f05907754d",
+    "title": "Qualcomm To Unveil New AI Coprocessor Chip At MWC 2027: Report - ETV Bharat",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNby1vOVVZVWpKWUlhbzR0UHNaVWJhcXZWOEM4QW5XdHBIY0dzaXR4b3c0b2V6U1hKNmlSOWtkcXhjUTF5Q09PSmhZamtuQ3BjNHpqUnkxWkZLQ1pUNjJUOWdNcVA0V2t3eU1WRVlEUWJ6cllzTEl5V0ZVTzB1enRPRk5rc0xrNVdQRGlrYnZJSXpYSlNibWxLRExmR1FNdTNndUd4OURFR1hDdVNLM1JCQkhiODl5N2ZyQmFnQ1ZtNnFBX1VCNEpWcGJhRHo2UlowT2ppOG95SUhYcWpwaXFGc0RYUdIB6AFBVV95cUxOTi1kTFprSVVTcEk5TnRnUzNxXzBBRk0yTVhsckZoYmxJZmJIYVBLVmJtQUdKRVJBSUZ0Y2lmNG5naDJjS0VPbklCTl96U0ZtWm01QW5HOVNicDZZZ2RFNjR6MHRHazJRLXBibHd5Z3BpYXplV2pqejdtZURPYVVtZEhWb3NJOEt5TGU1SU9tSUpqN1Q5NGp0Z1RtNVRlYXZESmpKQzYzRmpSV3BxeVFSTTVYSUctTnpDU2VMbWZMUjhLU194czhQY0RlbkZNbTlBVWlta0pDRklkV2U4UzRGa2ZCYk9QLW1Q?oc=5",
+    "source": "ETV Bharat",
+    "published": "Sat, 05 Dec 2026 10:57:05 GMT",
+    "discovered_at": "2026-12-05T20:40:55.241505+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "c28db715f791a8c6d56db073",
+    "title": "IQOO 16 India Launch: New Colours, Snapdragon 8 Elite Extreme Gen 6 Chip And Other Details Revealed - Mashable India",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFBGSjNOVVpUa1ZZaFQ4Xy1uTE8yNnNYVlRlNXRBSVgtX1ZsODliS01oNmVOaENiUkpMcGlfZW56T0kyMF9hUXFUUVZINkZnd19GTEs5Q3dZVGxabUt1aWg1Z1ZSWEx2TXFwOHFxVWUyTnN5UEVJd0xRa2lkdFIwVFdFY2ZfQk1mWHpTcU9uUmI0bEhMZ2ZOdS1lWjZ2bk11R2gwTmFFNzl5WDlfd0FaMDN0QzBmcTBhWnVBMXZQdmpJdHJmdkJfVVhqOFEwdw?oc=5",
+    "source": "Mashable India",
+    "published": "Wed, 02 Dec 2026 11:35:24 GMT",
+    "discovered_at": "2026-12-05T20:40:55.241410+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "a9eabdc546c956af0763653a",
     "title": "Waymo Custom AI Chip Accelerates Autonomous Vehicle Response - The Cryptonomist",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54b1g2azBLY0hjV2hWQ3NmRGNhMW5HYlhRVjhERmpBdzltYTFDRVZReU16dUx1aVkzSzRUTmh4MU54MWFVZVlILUFnNnFYdFEyazVIYXNMV3Z1ekR5dDJCRXFHS0V3OTlCZWdF?oc=5",
