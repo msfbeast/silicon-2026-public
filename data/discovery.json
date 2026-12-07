@@ -1,5 +1,115 @@
 [
   {
+    "id": "ae207bc2d3acf0e702b9ff9a",
+    "title": "Google’s 9th-Gen TPU: CoWoS vs EMIB-T, 0 Confirmed - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGlON01QYXdIVVhFRFlWS0hZSzlZeUhsdnYtb29ic19DTmthRmVybE9ZU2FuZC1tcUJfMkl5RDk5WWItYVlBZWJ3ZWM0cVp6Y2MyeFlkNHhSMWFRaDNtVWc4ZUp0czFheHJjekNkeG1FVG1XRDNpWHJCTU5fOUZVcU9TYWloSWdRZUU0NERIMTA?oc=5",
+    "source": "shattered.io",
+    "published": "Mon, 07 Dec 2026 07:53:20 GMT",
+    "discovered_at": "2026-12-07T08:31:50.274489+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "0de4ca653420731fa01280f9",
+    "title": "Purism’s next Linux phone gets a major CPU upgrade - OMG! Ubuntu",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56UjM5T1AxOUNoT3kzYzEwY1R3VVd4QWJTbzQxaEhJSDBBM2dHdFhzSGZjU1dMcHVSUW9WRmlRU0h3Y3NOaXJ4TTdRY3VCaFh1X1dFQ3huT19ncXRTMW1URXYwZmhYb0VZSHpyRWNhVUZsTTRuMVdEZHFsbTE1enPSAYQBQVVfeXFMUEl6NHZZaHY5RXJhUDNac1pvaXB2LVpleGJlY0g4djMxVjVsR1psSEYxbWMyNEYySjB1STZkdWx6a004NGdCMlpqUF94QTA4VVBuZFZRNWJldFh4QlFSNWhNdE0xMEF5b1puVEh1Mm5kWF9sdzRQSGRYbnpxcEZmcXVIRGRI?oc=5",
+    "source": "OMG! Ubuntu",
+    "published": "Sun, 06 Dec 2026 23:47:27 GMT",
+    "discovered_at": "2026-12-07T08:31:44.754995+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "ddefb9e62d0ee73023bfc869",
+    "title": "Will Qualcomm's Next-Generation Snapdragon Elite Chip Fuel Its Shares? - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYV9SVC1wdGlwVmNkN2pteTJTeDdSdkg0OXFTZ0dmMjZxZktLRnpTNWlIeWpOcEZEeUV0SWI0ZTRhRlJsbVVKSUgzemZaOUV3QXlWOVhhcHlzd0ZNcE5PRHB0bmpZb0t6NXZDSF94QjhOWVpxN2NIVFIyanRZcFpIYnU2eHF3RmYzRG5VTHd5Tkltdw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Tue, 03 Feb 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-07T08:31:44.444784+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "176555859b698bd60dfe1e35",
+    "title": "AWS Brings NVIDIA Vera Rubin AI Systems to Amazon EC2 - TOKENPOST",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uMFo4NU5RbzJMQWpRblFrRkxWSjAwT2hsTWowZ29HYU1ZbnotNnlXb19La2x0Q1JmdDQxOVJRai1yVE00bzRzVURBNTExS0FhZmJlYUZPcnU5VW8?oc=5",
+    "source": "TOKENPOST",
+    "published": "Tue, 01 Dec 2026 18:24:56 GMT",
+    "discovered_at": "2026-12-07T08:31:43.354945+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "cc88f68149d0ef1e03739567",
+    "title": "Intel Beats Nvidia To The Punch With New Super-Branded AI Graphics Card - ChannelNews.com.au",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQkdLV2dSRXphdF9hei1IZXQtT3FnTnp4bUE4Q2psWkQxQ1hTVTIzYnVTQzdqbjY5NHJBZEdEZ0FZbEtRaVFMeXR4RVRNMjNIYjBYcF93Q0VoS2EwVmZyRGRoQWJLNEk1RFdCbE0yZ3pUcnN2NDhJd0FpMENyNVZuZVVFeXlkYm5lM3k3MjZtTWNfeHVmc25QZ01sTDFpUlI5Y29PZkd3?oc=5",
+    "source": "ChannelNews.com.au",
+    "published": "Mon, 07 Dec 2026 00:52:47 GMT",
+    "discovered_at": "2026-12-07T08:31:41.125252+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "fe20e88e3406110cdb313055",
+    "title": "Intel Launches its First Super Arc GPU Before NVIDIA - GLITCHED",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzBTZjRJaTlZTWo0SDNUbENWQkVQX3NDaUxRM0Q2MlhfMnpYWm9FNVRLU3RGWHQwVHFBTzJWQm5xdFk2OVktdVJNQ3FraFRPYlg5Q25FYVhLd21KdFNOZ3VUejVVNENMZkdDYzJKNXZHWUpSN1RzbGVUbGdEY2JlUEhTUzlSamlN?oc=5",
+    "source": "GLITCHED",
+    "published": "Mon, 07 Dec 2026 08:04:39 GMT",
+    "discovered_at": "2026-12-07T08:31:41.125142+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "1cebe5b8ba93dbae392aae3a",
+    "title": "Qualcomm Snapdragon X1P-26-100 Processor - Benchmarks and Specs - Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLTExUkZ2cU9JeENZOWJDSGFiWlJsbVJzWGgwZTR3X0MwUmp2WHpGcS1zVk9TdFZBSkFxNXZhalJ6ZHItZUVqOHJrQXF5Z3BlVWh6SF9zbWJ2OUxITUtCVnFSVFYyaGNtSFpqUk1nZ0hJa2hzV1ZuZGFFVGs2ODdBRURRYXZuOUZiQmxKMTgwX0ozYmhTUVVXa3VybVNrbWI2X1RYNTh3WE8?oc=5",
+    "source": "Notebookcheck",
+    "published": "Fri, 04 Dec 2026 04:31:50 GMT",
+    "discovered_at": "2026-12-07T08:31:37.070097+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "d26ec307e4194fd635823a16",
+    "title": "Motorola Signature 27: Gemini AI, Snapdragon Chip Teased - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcnNYbjF1SVVLRldsOVVvdVlmcjlpUDFzb3NOamV5NnBaYTFUeU03SFZoZ3dTbFdyNFlfNUZoTXBiUl9mVzl4NjNoc2s5c3JoeXRpQmlwNWtCRjJYbjNHYXEwVzZ3a215Q2ljbmFQUS15elphMXQ5dUE2cWpXa0I1bWZTdkVINjJNdU03UU4taWhRQV9JUS13dTVIRDFPWHJyTEVuVUcxdHhoaVR1?oc=5",
+    "source": "shattered.io",
+    "published": "Mon, 07 Dec 2026 05:32:53 GMT",
+    "discovered_at": "2026-12-07T08:31:35.321676+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "1516510e829bf656d1f58559",
+    "title": "Xiaomi 18 Scores Over 3,800 Points on Geekbench With Snapdragon 8 Elite Gen 6 - Gizchina.com",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbTB2Zi1PRzZ3ekFpYXdkRDh4WFJfaF81SGZDQTVvZzZFWGVKMkxDdU50SURqZnVoRENObDhMSS1TcXlaZVFUNFJJOUEwSG1YWElfTElOODNJMWRiQ25SWUhIYkJUUUJmWm9OOUgtbWtNM0IydGhJR1hKUmRZWXplWVJIQXk1eW9GWjJ4M3JmMG1uSThLNTZYbEFDQ2pCY1lfRWFvNDU2MS1UcE5WOTZNempXN0l1QQ?oc=5",
+    "source": "Gizchina.com",
+    "published": "Mon, 07 Dec 2026 07:54:48 GMT",
+    "discovered_at": "2026-12-07T08:31:35.321644+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "7ea7cdbccce2d2a0827ef4ac",
+    "title": "Realme 17 Ultra Shows Up on Geekbench With a Snapdragon 8 Gen 5. Its Price Will Decide Whether That's a Letdown - Memeburn",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFBOUGk2bTg3MWlkTGZpSW9uZmczY0xhRlRTRnd6ZlpkTnNNbERtcWRWUFJzdlNaRkFVZ2hpSFl5SGhyRUp2N2NBSHhfcnlYenVYZGVYS2lIM3NyWUxaY0FldThuLUhBdUx1eEM5ZFFCVVJQNUNkZXBOdkZYXzlERVFYSzd1ZnJLYjlCVTln?oc=5",
+    "source": "Memeburn",
+    "published": "Sun, 06 Dec 2026 14:43:40 GMT",
+    "discovered_at": "2026-12-07T08:31:35.321494+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "12e9df404f5c591c1f70eece",
     "title": "Librem 5 v2 K3 chip: Purism's planned processor switch - NeoTeo",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0o0cy02b2t0VFNwdWJHQWRYcHdJZ1A0MWgzbm9uRFdLNWJEU3ItbkxhSEhRc21sNFJEUkdWSm52YXIyVXphT3ozcG1FS2lkb08yRTE3Y3hRMDBMVnNJVWRnUFpRYVA4TmEwOEpyRDdFVTJPTVNYbm9xVHIxRkRmVEV0WjlDZw?oc=5",
