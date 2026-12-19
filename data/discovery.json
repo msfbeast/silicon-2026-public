@@ -1,5 +1,93 @@
 [
   {
+    "id": "26e683904e6c26a2ac98dbf9",
+    "title": "LG Introduces Integrated Controller Platform for Vehicles at CES 2025 - LG",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOEpnb28xdVMyZVZLbjlUenh0YW5qUnYzVjB2ajZ5Ul9mQjdraTNoci1HcGpWM2ZOOERlc1hDN1F4WVNiLXNYYV8wWHZOR2RwUUxYZmlJWHczNnMyNkxoampDamdIRFFrLUd6RVlOQlNLRzNBSmNLQ0xfblBxMG1tdDJYUjlLRzRCSFdDdjFpaTZpNEpIREQ0VVBYYl9YRVZyblpTXy1LMFd0MU55Q1doRmhxT1ZJN2Y1b1J4LWhrYy13TVltN0g0?oc=5",
+    "source": "LG",
+    "published": "Fri, 03 Jan 2025 08:00:00 GMT",
+    "discovered_at": "2026-12-19T21:28:37.273568+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "5eb71a92505090dbe911b953",
+    "title": "EDA Vendors Race to Align With TSMC’s Angstrom-Era Roadmap at Technology Symposium - The Futurum Group",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGZYTXAtcWk1YkhTLVo3WkxYakxSYkNhWTB5a2NyU2FfMVJVNm1tc3ZrQ056TzlMY0ZIRk5RWjZRMHlNVlJBc3cxbEtTODg0N0tFZDBHdFpuRlhPQm1LbkZxa1REUG84MEFrdWMxTXNJY21JazZsYmZuX2dXdjZvc1RPZkIyZzhsSVpLeTNKYTk2S0psaGdnME5Jd3p3Ujdfc0U0c1czTGtjZHhoa3cxMmExaU9TOEU?oc=5",
+    "source": "The Futurum Group",
+    "published": "Fri, 24 Apr 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-19T21:28:35.403666+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "d13cb5a4b0889189b6dfe227",
+    "title": "Apple, Samsung, Google and UNISOC Gain as Qualcomm, MediaTek SoC Shipments Fall Over 25%; GenAI Chips Grow 24% - TelecomLead",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSWxKWmEtbHVmOHNNdTZmRThBNFExOGZEX3FLTVpoVHBzWUo0ejRtaTE1LXlZaURFV0ZMWTVrdXhVZ2NtR3pOZk1RUk9YU0xlVl8ybGJsYmotNVh2R2ZCcEdZaTU0ZDJxNUxoUTUwLVQ1Wmw1R1pKR09IMEhCWGx3NUxUQm9WNVpLV1dYOF9pc3Q1SG9tU0l6M2hzU3R2UmJ3d1R0ekdCaDBtLWZaX0lkc1NLOUVGNzFkbU01TktKdVpGc0VRQkRlMEJCVFM0dV9mNzBpSkJMbDVpcHBfVmxFQVhxMNIB6wFBVV95cUxQZE10YU5nVjdJZ1BYTjNtZHpoTXZvM1FPMUwwTlk3Z3FndE1XVTdxZWd5SWNzRkllV2hLTGM4eERCOXdjUVFqVWs0cGFyVVBRb3pockFXbzhfdlNiSXdXTVFfc0kxd1NGT0g2Q0dtQlNaSHVja1pMbjVZZGtORjBUdzBmWmlPWUhQVmQycF83TkJ5Y1dLeFBTOXNvTWpBQ1VsYzB6am8tMlJxWDYyOVN0MGJkZlZNYUpidWdScGc1TGkycFMtdVNiZWdHdVd1bENLTHQ2aU9tbEVKSDlXNVhGR2JjUFpyRDZCcDlj?oc=5",
+    "source": "TelecomLead",
+    "published": "Thu, 30 Jul 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-19T21:28:33.864953+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "04647461a3b3519c9584d191",
+    "title": "Google TPUs are becoming a market product - Jon Peddie Research",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrcDJLM1pxVmFYRFFHZDFhamw1VGFwVFhaY0dmeVdSSG9PNVdBLVMzaHVyaThJaU5BWHJ1b0QyaGdOT2ZmTzl0MzJsT2JNTlZPNkFlMUNqQ3pOZG45Yk03ZUFmWnpqSThUUXRSUThfNVVfRFpZR2k2UDBVbjVQQQ?oc=5",
+    "source": "Jon Peddie Research",
+    "published": "Thu, 23 Apr 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-19T21:28:31.595679+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "b2e36b1fc3774b7e851dd5bf",
+    "title": "Benchmark listings reveal 20 CPU cores and 48 SM GPU for Nvidia N1X SoC - KitGuru",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHpvNk9nOWJtUXRsU1VmeGctR2tGQnZadm5tdmtxZllzTVg1ajlkZk5rTHNGb1NqUkhfVnh2dDVjeUlhcWxKTVhncnV4a1NKNkVZQnlYbFp4d1NwLUp6ZmU4OVpFaURwWGk2b2h2eFVydmJTdWtMT3Zhd3o3MDRMeGVVaTBDNDkzdVZQdmw4YnNQYmNhWTNxaVc0X0R3NVNkTXRidWVWcHVGU19zM01WUTBIN2xxU3ZMVlgtTWJ6TQ?oc=5",
+    "source": "KitGuru",
+    "published": "Tue, 29 Jul 2025 07:00:00 GMT",
+    "discovered_at": "2026-12-19T21:28:27.931954+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "1069aeac3c10fd2a2fb42132",
+    "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16 - Phoronix",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZcVhVNkJDa3hFX2pkV25XNVJYTl9FOXEyUERWQVg2cHRKNFRFdDdEdXlDa0tnTDZVYkIweWFGQ1RLd0xOd0V1N2w3YmF0QjUyUWNaaE9ZeWI5aGR3SWxETmJOOWtVRVJwR3VQbVBHUnpVVFU?oc=5",
+    "source": "Phoronix",
+    "published": "Mon, 14 Dec 2026 21:56:00 GMT",
+    "discovered_at": "2026-12-19T21:28:25.613669+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "532d28bec2295dac2995b366",
+    "title": "Drive Fast & Take Chances: The HP OmniBook Ultra 14 (Snapdragon X2 Elite) review - Digital Trends",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVB1R3JxMF9pUnFVVDVIZXRmQmZHdWQ2NzUxbVlYT1Nnd3ZKbWZJWENlS0Vib2JyQlZ2WXZEQ0Ffa3gta2pXb0lUUVZfZnUxTFR0bGttS2ZVdG1OTlFJUTNEbkY1Q3ZRNUE1NXZiVElhWW55LWVZTlJBc3lYTms3QlNJVkQxRTRWYWd0Tld1R3V6QQ?oc=5",
+    "source": "Digital Trends",
+    "published": "Sat, 19 Dec 2026 13:48:25 GMT",
+    "discovered_at": "2026-12-19T21:28:25.613560+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "9fc8be33352b02b86d18b246",
+    "title": "Xiaomi's Xring O3 goes into mass production, with TSMC building it on 3nm - CRN Asia",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPal9sNzQ0blM3SnFSUWVTQjBTWUVLeHRqNUxXX0c5RWxHamJVWGxPNHJEb2F1NEliOG1iaXRrTlozNFdLZjROZWFSNllLb3NMTEF4S0NOZXprejkyVHFaOEszNXJhNURhOEFMZzJ0OUVlNlB0NDRyVlkySDNsV0xVeFpUdW0xNEVtZVk3OE44d1g0UDR4WW16ZEVRdVZWZWNLRjFUWmJPdw?oc=5",
+    "source": "CRN Asia",
+    "published": "Wed, 26 Aug 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-19T21:28:23.109965+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "72ad8599ae4e6f0232b80709",
     "title": "SiFive BigSky Ships the First RISC-V Server. Is the GPU Head Node the Prize? - The Futurum Group",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZGNlQ2J2cGZTYlloeVF1elYxVUV3d3VucjFZMV9CSFl6bGZwMVRydEdqdGdKaldXLUp2QzRBWEpkY0hBaVZLSzNGRnVTVlV1VldKWkdUNG9qZ2ZKZDFBRVRZQkJxcm90dFQwdXlwalIwUmtob3g2QzF2UEkyOFNqcDNLUVVQbk93ZzUyZm5uQ2d0WXA3NERTclRZZU03S216NjdCRnNVcE93WVM5eWc?oc=5",
