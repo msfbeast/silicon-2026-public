@@ -1,5 +1,71 @@
 [
   {
+    "id": "1d8c49ee4f3d4a8d30ce6962",
+    "title": "Intel Unveils More Cascade Lake-AP 48 Core Xeon CPU Performance Numbers – Up To 3.4X Faster Than AMD EPYC 32 Core CPU - Wccftech",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDRjOUNNY2lrVXBRc2pVU3kzbHRtOUpBekxybG1aWEdrOFJVWW1zT09qZVpvMDNSOWtWUlR5YlYwdElnTzFMSy1SNUNtd0dFcE1QWnYtY0p3cGZXSjBmc3ViSUp3TmVXaVRQc1kwSVNuX0c5YWxLNENJU0ZwdjlyZWlURUs5a1QtWmRfc9IBkgFBVV95cUxNLTF3dkhXb2lvc25xTFFvb0ZvRTU3bGoxUjJPRUhwd3FCMHY3X0x6czF6RUdqWVF2MTdOc2dkUDdUcEpDQkstdG1SWU4tS0pxUVF0Nm80VUFYZmRNME44RUtHRy00bG5lZk5xZmZVZ1g3b2taZTNYeHhlN0VEdmw1c0pMaENFY3k0Y0hVbXlsZDUtUQ?oc=5",
+    "source": "Wccftech",
+    "published": "Mon, 12 Nov 2018 08:00:00 GMT",
+    "discovered_at": "2026-12-20T12:36:07.030611+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "13a06fa86e5b407584009d94",
+    "title": "Qualcomm, ZF, And Mobileye Offer New ADAS Systems - CleanTechnica",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbi1EMzVIcVFKMGZpYkxiQjE2andiZ1ZJamhpSXJZTmVpdVAxbHpzdWdub21Xb3JYSlVUY21Ea013dVFESFd2alJmUmhUdGhrSTVoaWhNdWhhaFR2VEVYajdjRjUzRnpxOWptN3Y1RnFNQW9RS0RacGhYczN1bnNFSHBwUnNCaDFWc3djQi1B?oc=5",
+    "source": "CleanTechnica",
+    "published": "Wed, 07 Jan 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-20T12:36:03.305341+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "f7e8b4e07e67120b43c6b2d7",
+    "title": "SDR32 Is an Open RISC-V Radio Receiver Built to Replace the RTL-SDR - Technology Org",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaklMQ1BqWjVXUnBBc3hnWlFiSTJDTEtMX1A5N1gwZVZDTmNYV3pFUjNfYzNIQk9ORF9VanVUN1BPNk05MFdBeGtXODJFdGNZTzNQYmdFd3lIaUJKeGhDVUZiZkdWY3dJQlJhMWJTOWpGNzZUc1RNQk1mS1MxTkVRanZOSUliVEVBZldpOWMyZklMdzdCeVZGbjdB?oc=5",
+    "source": "Technology Org",
+    "published": "Sun, 20 Dec 2026 09:35:00 GMT",
+    "discovered_at": "2026-12-20T12:36:02.997304+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "1773dff857fe64c4814b0fd5",
+    "title": "AMD’s High-End Medusa Point “Ryzen 9” Chip Surfaces In Geekbench, Features 22 Next-Gen “Zen 6” Cores, & Radeon 960M iGPU As It Goes Past AI MAX+ In Single- & Multi-Core Performance - Wccftech",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFM4VEJsaTR5VVpRRER5bzRHSVZXTFZ5WVNNMGN6aHgwSVgyak5kb3p4Z0FWd0owX1BfRldBQmdqVnNuZ2VDSF96Zm5GRHUwV05rS2JoN1RFSk9rYjhwaTEzUEM0YWlTdlkxSGlzVGk3MmF2Z0xaTUlhYlFIR3lDZ05aYmVuUGl3WGp0UTVFQm9jdmdIS182WGVhOUrSAaIBQVVfeXFMTkVkTlRFNnNBa0xFM2dOOHQzUVMwMjJjdzJpcmVCRVJqdWxGMVdCU1VYWm00SDNYVWt5Mll3MGExQ0Z3MGNEZ3lCR3R5S3hnTEM5OG5IdW9GLXBSZV9YaF9SWG5hQmNvOEVJUEVXUDV4dlVjN2NrMjNMMGxwcko1OTl0MlU4UnJSNTJsdC16aXhvZmhhN25tRXRtdng3NjZUbWdB?oc=5",
+    "source": "Wccftech",
+    "published": "Thu, 17 Dec 2026 15:00:12 GMT",
+    "discovered_at": "2026-12-20T12:35:59.398963+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "68c828dbde9ea223cca3432d",
+    "title": "2027 Android flagships may cost painfully more thanks to Qualcomm's pricey new Snapdragon chips - Digital Trends",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbUoyZUZwZVFrREFYZ3EyNk90RDc5TENKdjhKTi1qNU11OEZtak1ZSkhaLTFiNGVrMm1SdV9JUGJlU3lHOGIyWTFKOFpEdTNsZVV2YjZtVmRhNFBBTlNVeXJ6Y0tZbnhCOXpLN1lRcVJFdzAtN1VvZXJoaUNXdG9FMXJSYXpGWVZWMjktSzZsc04tQXJuYl9NMkhWVWRFU0RvaE9xajNWcWtsZ093ZlVuOVEyak03YTQ1RkxHQjdzWEdlRUw4V01WSm1YYjY?oc=5",
+    "source": "Digital Trends",
+    "published": "Sun, 20 Dec 2026 07:04:05 GMT",
+    "discovered_at": "2026-12-20T12:35:52.717119+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "80f97d05b4a8ba732c1886dd",
+    "title": "Bad news for Android users: Snapdragon mobile chips could get even more expensive in 2027 - Mashable",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0pVMFlWVm16LW5GX0tmcV9fU3BSSlYydFRCZkcwa1VST3lHVFNjZUtYTHM0Yi1IT255cmJaY2w3QWxoUUJOcUlxX2NHTEhrUHhjMXJZTVRVQjBZTHk5RDVlSUVGMHBMVjJyMktKbTB0bk8yY0trcko3SUJqVVdzY0hvRVNBQQ?oc=5",
+    "source": "Mashable",
+    "published": "Fri, 18 Dec 2026 20:29:37 GMT",
+    "discovered_at": "2026-12-20T12:35:52.717081+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "dee58f2967149e06421ad409",
     "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins - TradingView",
     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcERyRVVYdGZfOWlaVV9DYWFwSlhOMU9qOEdneC1kZjlWa002TE5JN2tVLW1hcFJub0FkSmJmcnBlV1k4bEt4UXRUM3pGb19VWXJYZzZEOE9OdTdTNWYxYUNKT3g0UXV2MmtZQ3lmQWdiOWhwOG5EdVlYbWlDWVdrSGYyTC1PVGs4V1NDaDN4YWhRSlg2OW5GRFJscnhMY0ZpaEd4LThBS2loemxhczNhZkFud1I3dDFzbkx0U19jaV9SeGppT0NybllGQXFuQ0V4ODdKN09PRmRUSkN6UUhDWlEzRFNWcVRMSHdEV2JkR3hWNU5XekE1ZklYQUhWMzk4dmtFcC1KeDZ0WVNXQlJXSU9CYXhhVXhPcWR2UQ?oc=5",
