@@ -1,5 +1,60 @@
 [
   {
+    "id": "f8a99b066dbfe6f9cabedc7a",
+    "title": "AWS Trainium3 Edges Nvidia GB300 in Inference Benchmark - tokenpost.com",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83bnhWUDlsWXlpRDRTRnhtTXIxYzAxN3pYRVFMRzYxNnNFSVllVU9ibTdncWVPWXZ6Y1BGZU9JVklTUzFTdnQ0eTE3YnNyRGltbGVwN21sZ0xLWUE?oc=5",
+    "source": "tokenpost.com",
+    "published": "Fri, 27 Nov 2026 16:11:38 GMT",
+    "discovered_at": "2026-12-20T21:45:23.823332+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "5cb863a8df8d3689b159692e",
+    "title": "Applied Materials Partners with Intel to Accelerate AI Chip Advanced Process and Packaging Development - finance.biggo.com",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43LVNSNVBHaEZQeWR6QmxOaUgwbW1ua3YzRFhITEUxLV9La0p2SVJNejhEczByOHZkdHV4QU13RW82X29SZDZCb05NLTJMVldrR0lRcjFWNzlTVW9sS1FPWnV1bE9Mb1lNVzl2V3M0c29HdVJFRnc?oc=5",
+    "source": "finance.biggo.com",
+    "published": "Wed, 07 Oct 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-20T21:45:19.348389+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "40ae6d880d6258d5a5c86d6c",
+    "title": "U.S. House of Representatives to Vote Monday on Five Chip Export-Control Bills - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNanROVE42M2JnU1k3RVNORHdPb2U4NXNrckNvdmdSQjNFd1hDMVB3NENXaW1GMjhOVkpDUWViQzNDdzAxWFVsSmFKOTY4dUdrT3AycHhXTDJRcDJDUzRBWFZKZGlORFY5UXY2VkJxQkVDMS1GV29YVEsxOTFGU1FxdTRMemNDcDROaktvcVdaUWJjcUN3RmdENTZzMGRzb2RkUmFyS2FJQ3hrb0Y3MEtvQzltVHRobkh6TVdYZG14VTJGdDJuMVFuRGpLM2dqMS04ZGplVGpTUQ?oc=5",
+    "source": "TradingView",
+    "published": "Sun, 20 Dec 2026 11:58:18 GMT",
+    "discovered_at": "2026-12-20T21:45:16.309597+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "82c3ea191a0ed9f6331b95fa",
+    "title": "XPerf ™ Helps Customers Make Every AI Accelerator Count on AMD Instinct™ GPU Based Systems. - The Poughkeepsie Journal",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUVTeTBFSkZvMVdvQS1TQUY0Tm1QVHhGaUo1NWM3LUdCb3hXLUJ5dzVLZ1VfbmJMRzZ4OXEzdi1DLXpNYkhzcVVwaTIwX3BwNURLZHNsNkZVZk1FY19fM056b2FEYkJDeTFFc2oxQWpFcTFaX05RckV6OGVJeVBFay1SYVdIbXFPUGs3N0VBWVNsMEtSd2NFa2dyc2xJay1fUUc0YjNKTFd6cFc1b0xleTRvT1lOMTNmaHQxMmhicHlnSzJTMkpTWWhwWkVRdl9vRC1TNWx3M3NMNVc5RU5JWkVkM1ZRdw?oc=5",
+    "source": "The Poughkeepsie Journal",
+    "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-20T21:45:14.064948+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "3ca688b13b396562e2faeb7e",
+    "title": "Lenovo Legion 7n Leak Tips First NVIDIA RTX Spark Gaming Laptop - HotHardware",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNal91NGxwSnJDWHlNcEhGcUh3c3ZzREtsR3RKSnp3N2xmWF9jYXNPLURoaWRISXl3a00yNGJSME9OY0E2bGZvUnZ4X0hac3VYNGdkWTE1OGc5eGVZZVUyMDRkeGdTdU1FeVR6SWJ3c1FINWJsWDdSU3Q0SVpxU1NHRFQ0czZEY2I3aFlFczRMMks?oc=5",
+    "source": "HotHardware",
+    "published": "Sun, 20 Dec 2026 12:17:00 GMT",
+    "discovered_at": "2026-12-20T21:45:10.041618+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "1d8c49ee4f3d4a8d30ce6962",
     "title": "Intel Unveils More Cascade Lake-AP 48 Core Xeon CPU Performance Numbers – Up To 3.4X Faster Than AMD EPYC 32 Core CPU - Wccftech",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDRjOUNNY2lrVXBRc2pVU3kzbHRtOUpBekxybG1aWEdrOFJVWW1zT09qZVpvMDNSOWtWUlR5YlYwdElnTzFMSy1SNUNtd0dFcE1QWnYtY0p3cGZXSjBmc3ViSUp3TmVXaVRQc1kwSVNuX0c5YWxLNENJU0ZwdjlyZWlURUs5a1QtWmRfc9IBkgFBVV95cUxNLTF3dkhXb2lvc25xTFFvb0ZvRTU3bGoxUjJPRUhwd3FCMHY3X0x6czF6RUdqWVF2MTdOc2dkUDdUcEpDQkstdG1SWU4tS0pxUVF0Nm80VUFYZmRNME44RUtHRy00bG5lZk5xZmZVZ1g3b2taZTNYeHhlN0VEdmw1c0pMaENFY3k0Y0hVbXlsZDUtUQ?oc=5",
