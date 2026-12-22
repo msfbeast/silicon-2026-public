@@ -1,5 +1,104 @@
 [
   {
+    "id": "3ddb908b8832d95ced82ffe6",
+    "title": "AMD EPYC Venice vs Nvidia Vera: Why 2027’s CPU Race Is Really a Platform Fight - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTS1FOUwxYjJnQTh4T3FPaC1LMjZXdDB6dDk3cFBOeTA2X3NUWkttVFRtVm5BTWhkN2RpMzdQOTdjODl6NzVrZldCSy1tQkJjYTdfRlFvaHBUc3hnTzNKc29QUUdtQlV0Qk94SmI3clRWYlM0QTFnd185dWhuYm9EOGtydE9WTWxfNXU1cVdBemV1a2M2NlFKZ2J2OWZ6RjZKQm9LMzJtMWFKWEpTOXg2OUJVc0U?oc=5",
+    "source": "Windows Forum",
+    "published": "Sat, 27 Jun 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-22T23:17:21.210164+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "7c958ea00875852b131c2ffd",
+    "title": "Radxa adapts Allwinner A733 to Raspberry Pi CM5-compatible compute module - LinuxGizmos.com",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaTJaNDIxaU5uajN1alRLMlFOS3pqakxWSVE2ZEhnb3lsSnVWRTVHZnY5NFd4UW5QNXFYZXl3U09EYTk3OUJUZDg2VDhUSHRkVnp4V2JOZ1ZXMU9vUjZmczFZRUxxN3YyTWVveTlwaUJyOXpBZDFvaEpwVGx6eHNQVkhtMWhqNG41d1BrQndRdHRWREJrRWZJSmF5c0Jubmc?oc=5",
+    "source": "LinuxGizmos.com",
+    "published": "Tue, 22 Dec 2026 05:24:58 GMT",
+    "discovered_at": "2026-12-22T23:17:19.451629+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "4ca0dc6f16f8f4374791dcd6",
+    "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero - 01net",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVmNkOU50SkZUU0Jpb1RGRXZTaXg1OEp5UlNVUk1kUGpZaU93WHhUYWNsZkdKRHFNUEo2bG04NVRSLXVrTFBVSS1mYmloZWwzZWtPVURNdnBnN3BacEp3MGJ1cm0tckZfMGtMX1NGLUxsaml6eUZVUk1BazdHeDI4TkpYMlJfUndhTFZrczVmUDF6TXZHX2ZuemZodDBFSEVZdE1jWDl1VjRnOGl4M2xZNFRKTF9UV3pHM0FjdWpNRXZLZkk3bWdIMTFvRlJBZw?oc=5",
+    "source": "01net",
+    "published": "Tue, 22 Dec 2026 22:12:00 GMT",
+    "discovered_at": "2026-12-22T23:17:15.460631+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "eddba998c20118732fa7e3f3",
+    "title": "US House Passes Chip Control Bill 331-0; Nvidia Blackwell-Class Chips Barred From China Sales for at Least 18 Months - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pZG9HQjlBdXpMYXRYYVVTcGVJX1RyZHZmNmtoOUxpeHE2OThiMHBpUjRRY0RBODNnM2NYZHZvbjk5RF94ZmV4VkpDTzE3eXZxNVRaaEV6QlA2Y2dnX2k4bDR5U0duVkZZMzNQRHVoMW9zamgzVGc?oc=5",
+    "source": "BigGo Finance",
+    "published": "Tue, 22 Dec 2026 00:05:00 GMT",
+    "discovered_at": "2026-12-22T23:17:15.460510+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a0315dec41c39bbc659b32a7",
+    "title": "OpenAI Helps AMD Challenge Nvidia’s Software Advantages - NVIDIA (NASDAQ:NVDA) - Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmYzSVlKYVJ2cUlZQ1VndVAwQTJ2U2RZald6RENfQWIya1VjN2QydFBKOGZ0b2NlbTA4RzRmSVVxZTJCbE1UQVRIcF9IVEZjRi1jakRwRlphY3hTZDBjbEMwRUtUeDQzNGxMQVd3N0pYMG9TcFJHV1VVaEJ0MldmZDkzaHk4Rm40MjBaU1hoQUJ5cWsxTjdpMTA2LTdCSVk?oc=5",
+    "source": "Benzinga",
+    "published": "Tue, 22 Dec 2026 17:00:13 GMT",
+    "discovered_at": "2026-12-22T23:17:15.460286+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "42aa8e7e96e61f7da08a6918",
+    "title": "Intel 52-Core Nova Lake May Beat Zen 6, 0 Dates Public - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUNSWmJvUVRNT2RwX3Vkd09BTGpqSE9NN2xLeWlLb2h5OVNQd0lHTmxJd2VZRjdkUFhsSlZTRC1qY1lQYWhFSmpWeDB1QjFhd3hfZFVHbEZOQUJUTFJfQ2NxUFBfc0ZnR203dEdFM05oZ1RiSkhTZXlnOGtld0F3TVE2UHFWWmpic2EzaFk2a01NbG93SzBLRllfdTFXSEl4R2Nj?oc=5",
+    "source": "shattered.io",
+    "published": "Tue, 22 Dec 2026 11:28:25 GMT",
+    "discovered_at": "2026-12-22T23:17:14.756323+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "9d450f379f7db420bc28ddbf",
+    "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16 - Phoronix",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NR3B4QWRWVkt2bDh3ZXEyeF9LLUllWm1UOFpYWnk1MGRHUEU4azdwd0hyRV9XdkZsVHlMb1hFeDYxMGpBUnZDNVQwNTc5aE9ud2xKOVFNS3RpU0JQU01fNTlfWFpvcWJuLXM0TFptOXo?oc=5",
+    "source": "Phoronix",
+    "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-22T23:17:11.081689+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "992332335c7ed68f9ffbf6ac",
+    "title": "Samsung Exynos 2700 with 2nm GAA process, Xclipse 970 GPU unveiled - FoneArena.com",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1N0wtVHJwd0hCYUg0T3B1NTVZbHVMRVU0eTc1X3lxVG83X1JhM2l4dmRaeVVtQmlUSjZwak83UDZLTWQtbXBnWVVjMGR0YXdBT0RLZVNkUjZxRlNPSGptaERCNTZlR29wd1NXb0ZfTUpkMmhWczZicnZhd9IBgAFBVV95cUxNdTU4U183cV9jZ1BMV3RmSF9nNVNMdTNoTjVzazFreHJuMUN0aU41b010QVM1M25Nejl4ZlpSQ2tiTDI3NXpzWW5LWHczMVBCZ01FZ1Z2aExEblJnT2dpTEVnWUdyRkdHZlh6bFNLdU8xdDNWVWV3eTY5aThiTTRjMQ?oc=5",
+    "source": "FoneArena.com",
+    "published": "Tue, 22 Dec 2026 15:50:32 GMT",
+    "discovered_at": "2026-12-22T23:17:09.718216+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "ba3e18934e1453e49c8408cd",
+    "title": "Xiaomi Xring O3 Debuts in 18 Fold; O100, D100 Due 2027 - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVFTMDBEVGVtcmVoMVBWdkdtWVFiMHFwczlzY1JRWHk3ZjJGRWxSTDRxSmRCeHF1LXZQdnpwczcxMHlrTHdzY2diY1I5bmRicFpFbzdLVWswYTdNWDRxN1Y4djdyckpLeW4tTnZqeE5SSy13aVMwNkI1ZGxnRTlLdW1fbTRBazZlbDNCWDFwU2ZiUDdC?oc=5",
+    "source": "Windows Forum",
+    "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-22T23:17:08.540827+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "446ef2d9a48399991537b81f",
     "title": "OpenAI Launches Voyager Program; Undisclosed Model GPT-Ada's Chip Design Capability More Than Double Previous Generation - BigGo Finance",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwSnZnT2dxTTZhck9IemRYbG9NdDBFb1R6WWMwejVkWml5cFZVUk0wR2pkNXBiZHc4bUZ1ZlhMYTFMRnZsSGVDSFg4TXdqcmRCSXpYc1pJTkQ5dnE5WjlFaGN5TFNHNURGWFRnVUZjUkFSUi0xNGc?oc=5",
