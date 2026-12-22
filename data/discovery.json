@@ -1,5 +1,126 @@
 [
   {
+    "id": "299a472906f3fa85bd8e439d",
+    "title": "What’s new in AI infrastructure and orchestration in December - Google Cloud",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5",
+    "source": "Google Cloud",
+    "published": "Mon, 21 Dec 2026 20:46:43 GMT",
+    "discovered_at": "2026-12-22T00:47:41.175347+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a4463a290c84361f68bd1a80",
+    "title": "Microsoft Picks Intel EMIB to Package Future Azure Silicon - The Futurum Group",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYU5id1pGX0dlXzRYV0FvMW9YLV94TGl4eWFMMEx4WFFGajFBaEtmQUZMMXMyM3RodWFYUEFGejN3eWYtV21aQkRLNlZIV24zYjBRNENFeW5hOEM3TDE0Z0hkaDhtVVJHYTdVOHVOc2tuVjZpQnpxRkExMFV1TWNWOGEyQlVQYUlmOGEtZ2pkaHBFQXJoZzZKaA?oc=5",
+    "source": "The Futurum Group",
+    "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-22T00:47:37.385313+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "d59ce772e7b03b4fa5e5b003",
+    "title": "Bosch Global Software Technologies’ TrusteD-V and SiFive Join Hands to Accelerate RISC-V Adoption - varindia",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSUV6d2hIX25DTUlPdk1JY0Y5ejNmWVRacW5xZmp1LVVsYlNCQUVuMlBBZlQycnJJZWRfdWJZWnpiRGZFaGRmMF9yYUFDM0g0a3Rlc0gzTVhNS3JaNldXMXk2eEswcWxaUlN3eUlUOV9KTzBCdnZEeVZ1WndHdGdtWmh4UGZzd0xjQTNTWlliSGRLWVUxazZQZnVWQlhkYnZIa2FHTVNja3MwbWFfNHBRaktXcVp1LTVfV2RUVEw3bm01XzVlYTZLVmFFZ3g4alp5?oc=5",
+    "source": "varindia",
+    "published": "Wed, 16 Dec 2026 23:03:13 GMT",
+    "discovered_at": "2026-12-22T00:47:34.703971+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "c3e7da63bfa16b550e182a31",
+    "title": "Broadcom, the Victory of XPU - Longbridge",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzb1FPQzdnQUl3d1ZIMmlXblBLejNPbWFtUkNSQV9SQkQ1ZS1CbHcyUUR1ZDNYREEwWVI5cnV6cU5kdGtqMXpWUE9WWjFsVlM0Ync?oc=5",
+    "source": "Longbridge",
+    "published": "Mon, 21 Dec 2026 14:17:31 GMT",
+    "discovered_at": "2026-12-22T00:47:33.696821+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a550c97ece70ed6b140b3ca6",
+    "title": "Broadcom’s XPU Triumph: How the Chip Giant Won the XPU Revolution - 36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rVU53aThUaUM4Ul9hS3NLcEtNWE1uRGhQZkQxTjlac2hrSXZHNHc3SU5CaDItREF4LUVQWDJ5dzNLREtKWVJ5bDY1YU5ObDdKci00?oc=5",
+    "source": "36Kr",
+    "published": "Mon, 21 Dec 2026 11:53:40 GMT",
+    "discovered_at": "2026-12-22T00:47:33.696803+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "186511934f2c30e0d1c2c68b",
+    "title": "Amazon and AI agent provider Instinct partner to simplify online shopping - SiliconANGLE",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaU5xNURDTmpuVVNXSERJYkVoMlI5WXJ0ODRCekVBWWZzc05pSl9iY3BkMlpReXRUY0JuVXFXSWZJLWFkbmNMTWs2MkN6c0FxY0xxeGNUbmhNNF9kYklrSGZFbkZiSFZ4c2ZZRXBaMS13U3BjeENQWmxSTk9jQUxpbWxpWW84TGs3bVNKem8yZmlGSmdsMHZOSkVQalJlc2FSMGFmbGNpUW9QdVlRLXU4?oc=5",
+    "source": "SiliconANGLE",
+    "published": "Mon, 21 Dec 2026 16:15:00 GMT",
+    "discovered_at": "2026-12-22T00:47:32.851993+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "fc7fca24df8b03628ed4f743",
+    "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMFVLdmR5R2VENmVSejZhSEo2MTRrTU1qa2RncmJ1MjhucnRBcTNFMzB5Y3VmOFNQZUI4MGZmVVhNYmhBY0dVenBpb1BnYWk3NHR1SE1JMnNpR01uTmdDN0hWbGVDS21PZHRvc05tSG10MjZIclI4UW8temllbVRkUGVkYU42dDlTallySF9USF95VUIzRS1fUGVR?oc=5",
+    "source": "CBS News",
+    "published": "Mon, 21 Dec 2026 16:14:20 GMT",
+    "discovered_at": "2026-12-22T00:47:32.395444+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "5325144d29a701f459ebcba9",
+    "title": "Could smartphones get even more expensive? 2nm flagship chips reportedly top $200 - Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQVlJYXk2TVJvZ051TEFOVlBwcUUwYlBFUTNkbkFsR1k1anlQa1VwQkhlUl9lX2lkeDlvRmQ5QmpDMVZTSjR5aXJwX1ktS19ER1RJNG5MdjJpUm5GOWt0bE5SY3lyN2EwNFhWM3dxUGR5R3ZiWHBBOFNjTnJ3Ty1ma2M4QnoxVnAwcDRkR21TSVNtS3d5bU5UZ09jdUhmTXhaWlhYelhZQ2RzVE1BNTk4eDFxVGdIOW91VDZmNjBpd1NKdw?oc=5",
+    "source": "Notebookcheck",
+    "published": "Thu, 17 Sep 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-22T00:47:30.531247+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "560d5810ca39657dfc5a06dd",
+    "title": "Palit unveils its first Mini PC, powered by NVIDIA RTX Spark N1X - عرب هاردوير",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwXzF5SjNGaE4yYmp4aHgyNnQyeXdPbG5MaG81Z0M1aEM0Ti1kd1FmMktlNjYteFVMQ01wa0dSTDE1eXFySlJmYWJDUFN4RGNvTjVsQmMydDBhdkZpTnMxdWhGTE5DNkRpbDdPSTQzSQ?oc=5",
+    "source": "عرب هاردوير",
+    "published": "Thu, 17 Dec 2026 14:16:18 GMT",
+    "discovered_at": "2026-12-22T00:47:29.216101+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "db0e4143df9a756e49ca85ab",
+    "title": "Apple M6, M5 Ultra Launch: 80-Core GPU, 512GB RAM [2026] - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NSkw0NnZ6M0Q5WUpGdko5U2ZLQkFDMDNaUFpaMjhhT1VkVERtS2d4SGJ2amMyNEFaV0lBZlpwdkJjTGpEWHJXVHY2UTQxWUpfVGhuTFhrdEhRQzJzdEdiWjhwS2xMSklaVGhJTG5ROA?oc=5",
+    "source": "shattered.io",
+    "published": "Sat, 29 Aug 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-22T00:47:27.597422+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "b239ad559822b297aa6bb529",
+    "title": "Snapdragon 8 Elite Extreme Gen 7 will retain the 64-bit LPDDR5X bus and support up to 32 GB of RAM. - GameGPU",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQay1QRThxY3RFOW55SEFzMUotemVpQnNjV2x1TE13aElGZGhMck45Z0ZpT1VlQXUtbkdOcldKamhnOVlhSFRCdC1EZG5zaFhNbDRwRDAtZVpSdG5wbTc0VmRvakRRRHdYWWlWem9HZ1NDcGZyX0ZyVmk0SDBLajRVNTNOb210SGllUWVOaWJEc0w0QlA0TTBaNEttM1NROEdoWW9ja1NnUks4VElPR1p5VTdWamZfTWZ1dkJBTlN3dWEtV0xwaWtYRElFYUNVdDA?oc=5",
+    "source": "GameGPU",
+    "published": "Mon, 21 Dec 2026 20:37:08 GMT",
+    "discovered_at": "2026-12-22T00:47:26.272013+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "f8fee306202244ce748c0b42",
     "title": "GPU and TPU utilization with multi-cluster GKE Inference Gateway - Google Cloud",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0JEeFJFdm82MVJ6TjFOTXFqc21IeFNhSzN5bmNuRU9fSnplTjVGakFPVXMtSmVCam1KN08wNFVXV2U5QzN1cFR1TkRpLVBrcFVDcGpiV1VHZ3hpcjlFc2ZzQlR2dG1kVU1rOVRvRDJKRXo1azVXZmxGOFYzMGhBWFJZZVRlT01JMk9KVXNZTGtaUkxTU2FfcWV0UVhmVFhYMmtORmowczlXQV9vS0VqYUY2eHRBUDZLM3k5cUxEYVR5SDA?oc=5",
