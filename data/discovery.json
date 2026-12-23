@@ -1,5 +1,126 @@
 [
   {
+    "id": "bbe3d9a1245b409d612991c9",
+    "title": "AMD Zen 6 EPYC 9006 'Venice' CPU models and pricing detailed, 256-core flagship costs $15,000 - TweakTown",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUzVMenRRSXNMa2xqWkptc0NsdDFMWGhjcllHTWdRMjZIRkJicHBKX2ZrbzdBTlNhVnV1ekZFLWpHNVRNdElQWk00c2VKU1JuQ0pHcjFybC05aU1zYnFIUjM2RU90V19GSkJsd1hyMWF0YThLVHNXTDFMSjlCRUpjbWFaVjNZTk9oRlJla0tsV2x3UXU5WHVsM3E0YUtCRUV1U2pWM1Ria1JzSnd0QVJRWDBIQjM1SGtvbzJ5OXliSlhZZ2JOTkx0U2NSaDdmWmI1T3E2bWV5UDhhTnZF?oc=5",
+    "source": "TweakTown",
+    "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-23T23:12:57.993306+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "ef885f94d7c6e8f4c0f3df4f",
+    "title": "AMD says its 128-core EPYC 9006 SP8 server CPU has entered production - Digg",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1QM3c4Z3hQWVV1ZS16SXhIYzltWE9DeS1RcVVfcUQzU2NaVkNzQXJ3bUpxdF9hVG4zOWM3aG9lT2RYNzZB?oc=5",
+    "source": "Digg",
+    "published": "Wed, 23 Dec 2026 19:01:29 GMT",
+    "discovered_at": "2026-12-23T23:12:57.992992+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "4d1aab13ec99508b5022312b",
+    "title": "Intel Panther Lake-H High-Res Die Shots Reveal 18A CPU Design - HotHardware",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tZGkxU1BzbXVQOFJOTUY3bi0zZ282dUZJWjVtamtFbXVESnQzSTI5cFN2N3MzbTZNbF9DTllCbzhZQ3psVThGWG9sTFJVcG5WTExFOW9kc0NuajBYdVZz?oc=5",
+    "source": "HotHardware",
+    "published": "Sat, 07 Mar 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-23T23:12:57.108999+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a0d195606ddb63ab3c1545d1",
+    "title": "Pixel 11 Leak Points to 7-Core Tensor G6 Upgrade [2026] - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40dzJLdXJMZ3c3NHRaZHFPUnl5bFNxNGFhY2NwR180aTNlVTFFM2FGdUxyaVpEbmJFRFVYdHd4ZjV1N2ZnRmpvNnhfdW4wRVdkaGhJR29UTmtSZUZfX2NrbVU0VGpQY195?oc=5",
+    "source": "shattered.io",
+    "published": "Mon, 14 Sep 2026 06:53:53 GMT",
+    "discovered_at": "2026-12-23T23:12:57.108973+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "5bef0de09429d49dd182b576",
+    "title": "Five Chip Units Now Producing as India’s Electronics Exports Reach ₹4.24 Lakh Crore - The Policy Edge",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXhYTXhkTDAwc3U0bWZUa1Y5NFI3TVgxRnRWUm4zMk43S016ZWpvOVBZUFg2TjdxOUJsQW5NSjVNRnJtQnl0SGpsRUFvVXpVYTBSckQxQThZY25zWnk1dURFb0VMeUNQZDlNcXVIQVhIQkdFWElnOGJINTA1dUhRdGJ0XzFWVG5hazFlSW0xSC15QVpjY3NhSEtVMzE4cHpTUk00S3hOWXFZU0tI?oc=5",
+    "source": "The Policy Edge",
+    "published": "Wed, 23 Dec 2026 07:11:06 GMT",
+    "discovered_at": "2026-12-23T23:12:54.657111+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a0eedf6904e883d421c234a5",
+    "title": "Custom AI Chips Are Projected to Outsell GPUs by 2027. Here’s What That Actually Means. - Gadget Review",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUkR5eXcza2tOZHpCZnJlRTZDRkVJS0g1M3NOZ2d0TUxvb2lacmtRb1VjcGJHSDkyYUQ5NFpNcElBSXMzMllVMl9NRktsUlhIZGZOd0l5N3l3ZDg1WnBxUk9qZDlkWDFYTkVyNExuVzNXSDBnNDRtTThmNDRObkZxQUJRcG9BRlFwWjlRWTNjQmV1NWxia2Z3RjZudm1pMEZOV3V5Zmp0Uk1GMDZKaDNyYTcxdw?oc=5",
+    "source": "Gadget Review",
+    "published": "Wed, 23 Dec 2026 17:04:57 GMT",
+    "discovered_at": "2026-12-23T23:12:53.681351+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "4cfd91a97d99c004677a4ab4",
+    "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+    "source": "Reuters",
+    "published": "Wed, 23 Dec 2026 17:51:13 GMT",
+    "discovered_at": "2026-12-23T23:12:52.255998+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "470315add0d8f56597b72dd6",
+    "title": "Intel Core Ultra 9 4950K at 5.4 GHz trades blows with Core Ultra 7 270K Plus in Geekbench leak - VideoCardz.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT0hMZVFRWlZlY3Bnb3dscW9hcHQ3OGVwY2Zpa095Y0ZzTVNkcVVtUExlNHdwMkFuR203ZHpzZGtEOV9RODFJNXhtYUJrU2lsSGFvY1liVklvNWJlbmZ5U2dKZHN4Wm9BNllFdzBwMW1HU3hOWVg5WTdDa2RxR3I0MWJEbUdEYUlhZmNxS0hEWWZjeXFEWHFYeldONlpYUzdmOWE4Q3JxNW1LSURVa3JlRTlJTmZhQ1drZ1RtV1VyYw?oc=5",
+    "source": "VideoCardz.com",
+    "published": "Wed, 23 Dec 2026 16:36:55 GMT",
+    "discovered_at": "2026-12-23T23:12:51.100214+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "90a40a26106feecf8d02214b",
+    "title": "Nvidia RTX Spark Brings CUDA and Shared Memory to Windows 11 Arm Laptops — Megathread - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNzdBWlhRTThrUWllbDBnOWVpN2lWY3RXc21TQ0k0ZXJqRF9fWnNJUzBRb3hUQUFNQXFxcGxxcUFJbWlXOWxiWmdPSk5oaWZYLS1BZnd6emZpTUlJMU1CTXVLTUFzeERzbHVacFJ1a3pKbDNNdUFTNjB4eUVTUWM1cHRQUGFkc3BnUUw4ZFlncG5NX09sQ1lOTE9iNnNvSXZLc1pMbmtlZkFNUDhRTHI1UTBDNFB5eGxOemxCMDhoRVZFYVNNMlRWanpqdmh5Zw?oc=5",
+    "source": "Windows Forum",
+    "published": "Sun, 20 Dec 2026 06:51:59 GMT",
+    "discovered_at": "2026-12-23T23:12:48.536470+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "9b25f0543b8629fc11ce607c",
+    "title": "Snapdragon X2 Elite Extreme: Windows 11 vs Ubuntu 26.10 Benchmarks Split as Linux Boost Triggers SSD Instability - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYWxNUUgtZUtQWVItUkpDTTJFNWhHNHJSS2tDdGVyYnp3RXdIU0psYjEyWUlUNlBoV2QwaWtIajJSNThaQ25kbFpUQVNYODV3bWxNNnRrd1JLd1hTSzZMYnhpUzVVVE5VNllIMjBFRkJsVDJLbzQ5N0Y5dnBnN0w4M09ud2d5dzBsbHVNanVWTlNteVdOamY4MndDdmdSNEx4bVJ4RUVuN3FyQWxsQ3B5Q3VONGZCSjhadjVGQ3l3ZGJnTDcyNEdfdXMwYVpCaEl6bnlDb0x1Zi1yeDFEUTI2OEZiMDRlN2czV1lOQi1yYjU2TDg?oc=5",
+    "source": "Windows Forum",
+    "published": "Wed, 23 Dec 2026 15:12:27 GMT",
+    "discovered_at": "2026-12-23T23:12:47.120562+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "1b3cb39ae9c9bdb6f65b6e6a",
+    "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme Review - Phoronix",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKX3lfaGRZYU1vSTJGN0RTemwxNGdWNUg4Z05LcEhWLUotcXB0dlZDbWNxWHZBX05ROVBIcUR3QTdvQ0dZZWJ3SnJLSklaQm9EMkw4NU8waGhlV01iUWZxSnM3Z2NpR2VSOXZRZlM2VWhIeDE3UlE?oc=5",
+    "source": "Phoronix",
+    "published": "Wed, 23 Dec 2026 14:25:00 GMT",
+    "discovered_at": "2026-12-23T23:12:47.120500+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "0f2dd5b2b440db0ae59948f9",
     "title": "Broadcom Rides Rocketing Trend For Custom AI Accelerators - The Next Platform",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3J6bm9VajVKVXFnNnZqaUt1RkM5RDJXUjF3eE1uVHdsTFNWT19Nb080ZnlEemxPemNZN2RVRTQwemgtcWY2RHVnNTExYXNQbkt1elNCSGhQTXBIZTRjcVNCakE2WTFlWlVQem5ITlFuODZyTWdJaTRTV1dWaWRGaGtubHhkVnNGejBudS1HcVRmdENMY3hmU05FSTlKM21uRll1bk9tMWF2NTAtYkNITXoySQ?oc=5",
