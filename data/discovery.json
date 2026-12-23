@@ -1,5 +1,126 @@
 [
   {
+    "id": "562966e7368f525cb026d814",
+    "title": "AWS Trainium3 vs Azure Maia 300: Availability, Chip Specs and the Missing Benchmark - Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0dHT01DYlZKemthcXFCVnFpejZBenFFSm9oVUt3SXpPQzV5eXZJUWFQbEdwNjF3b1BFcXptMjBjakRyYnV2U2FJeVMwVGZDRDBtZmNjZWthV0daRnZWTGc3UExkSXYtZUJidEhYeEtEU09ERlNQTmhFa0otbUN2ckxDWmhJY3RyVkt0X1hwZ1gzUndPcVp2elY5ajhvNUFZVTNmWlFRNFR3czRpZ3hQRTNMbk02MUR5WmI4?oc=5",
+    "source": "Windows Forum",
+    "published": "Sun, 08 Nov 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-23T06:14:33.392043+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "6919eba267fa1b3b632531ce",
+    "title": "Amazon Trainium3 Specs Leak: Memory Capacity Eight Times That of Nvidia's Groq LP30 - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tSkNRaXJESll4SDEteW9vQUsxWVRvQ2liclhFNUhNVVQ3WDhtX29TQTNlZVo3NWprMVJSM2tJYk5ZMGRUUEFudXFmVzAwb3RzNi0yU0hucnZWVEVtZ3JRcG9oWmtSSzBNbUt6YkhMX2pUenoycnc?oc=5",
+    "source": "BigGo Finance",
+    "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-23T06:14:33.392014+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "e609aef7dfbda30392819174",
+    "title": "Amazon to Deploy Faster AI Chip That Competes With Cerebras - Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU19Bd0dmN3BFT28tM2tMYl80S011aDZPWTR5Q0xCdktwQWhYdEs3Yk1BbFRXY3BmM3RwTlc0X3dZTDJ0TGlEUlFHMWYxdXNOMzNyWnZSUTFZYnVCVkN3SU9Yb0QtY3ZIY2ZGUVhta3phbl9aX2l0RnB3cXdna1NxZHprc29fUmRXRHNvWnRiMTFWMjE2Rm9Ja1VTbXJ3YUlLSjYxVEVUQWlJTWVrNkZN?oc=5",
+    "source": "Bloomberg.com",
+    "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-23T06:14:33.391972+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "fb41b6d53b5ff642c968d6da",
+    "title": "Tesla FSD v15 is AI4’s last shot as Musk reveals how little compute is left - Electrek",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UeTRrNGZ0d1lnVXozUjNENmg3VktIR253OUlzVkhfMldvM3d1UVFiOVYxU1lsdXpZU2VoSWRMdTBvSzA0Y1B0ejFvMy1ZT1NSczJtY1lXWGZDdkgxRjVuY1JDaDRtWG5WZXJnY25RdUdaZE5fZDNaWWt0UVd1QQ?oc=5",
+    "source": "Electrek",
+    "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-23T06:14:31.047384+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a57597aea630cca8197729be",
+    "title": "Huawei Moves Its Next AI Chip Forward as China Builds Around Nvidia Restrictions - TechRepublic",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXN5d1lNbkRIME1YeTg2ck1zelhLRTJ0Umpxc0xBTC1YY0Jkd05vQ2F0V0w2a2x4bm5RR2ZvaVBvSklzeEQ4Mzh6QWV2aUZiWVRoRk1FUXprUVlDOE03aGZNN00xWFYtc1NOaE1MdlNWUHZQOXVlZ3VPQ0NnYUI0V2F3ek5kTGVEMVJKaGxOQQ?oc=5",
+    "source": "TechRepublic",
+    "published": "Fri, 18 Sep 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-23T06:14:27.598648+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "422676f54fbdfbd6bb01d803",
+    "title": "Custom AI Chips to Outship GPUs in 2027: 25M Units - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWRyemt6Q1QxOG1rbkVNYWlFaGxFdUJoUHliWklNblMtMGhLLWRNaGJBMjN2ZjAyT3RPOEdNU0VaSk8yQlFhaGg5YTNzSVZQb3FwVUJ6WnZQRmJzTFFFcU1RaGlTMlQ1RGs4Y2FmRy1ZcWpzRnFBU2RzVy1fdDJEVjlvZHJUUi02ZFZoLVVwRzZHV2p4YmRiU0wwVDk?oc=5",
+    "source": "shattered.io",
+    "published": "Wed, 23 Dec 2026 02:45:57 GMT",
+    "discovered_at": "2026-12-23T06:14:24.403285+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "d389704b6e99908653f20922",
+    "title": "Export Controls Modernization Act Would Ban Nvidia Blackwell - Memeburn",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cVZ0YUR4Y1JTdlNOX0ZTR1ZmV0pxOU1rZFdyN2tEcUQ4X3k2bG1KX2Y4aFNWbUNnQ0VqekIyaDhTQ29tNEExblFVT2YxVHM0UF94Nnd0U25vb2tlTU1URFlYNWZ3UQ?oc=5",
+    "source": "Memeburn",
+    "published": "Wed, 23 Dec 2026 05:34:17 GMT",
+    "discovered_at": "2026-12-23T06:14:22.946131+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "7a089324215681e12cde8155",
+    "title": "Nvidia-powered laptop with up to 128 GB RAM and a 6144-core GPU leaks ahead of launch - Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQzNOUS1zcVAwMlJyVGlpX3p5RkxRWnM3MHp5clIwSkFfYmQ0UUltbURNclQ3Z1dwckRuc1Vhekc1T183bXlfNTBXRHdnTUpvUjBlQkNJeFc3Zm1WRl9DdnlxMWQ0S05WZzh5YnppaGZKZUtiWUxfYmVsU19GXzluLWVidFBDNUtaS19JMzRzR2dfVTNzejZwMlB0NldMQlpvZkpyQ3J6R2Z4SnhlX0owejZmWUNrOFZaUkRvQThla25jQkx6bTdJeVhR?oc=5",
+    "source": "Notebookcheck",
+    "published": "Wed, 23 Dec 2026 01:17:00 GMT",
+    "discovered_at": "2026-12-23T06:14:19.257615+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "d951a64f08cc6967fd4ccf60",
+    "title": "Samsung unveils 2nm Exynos 2700 with up to 33% faster GPU and NPU - MLQ.ai",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUW5rUnZ4WnZfRS1NaVR0TWVfWFJBX1lrX0JTdmpja0V5TzlLeGhVZUVVLWU0NmZMYy1iTHhwVFZIQ1pNOXZkYkZiTlFVRkJrRzlqV1BzVEE3MnRGYXJsSmlZbDVOeU9RTVB0TDJpUVViWXdobDN6MVc4M2ZWUnI4dVpGVmRheUFkaU83aU13?oc=5",
+    "source": "MLQ.ai",
+    "published": "Tue, 22 Dec 2026 14:03:56 GMT",
+    "discovered_at": "2026-12-23T06:14:16.481392+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "3178adb4368ddde07c84ff24",
+    "title": "Exynos 2700: Galaxy S27 chip with 33% more GPU performance - Basic Tutorials",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWEZESlA2WEFPV3pOd1h4bW1LNndERlNWZWpuSGluX3BlMGJtZExkWDJpT3ZmN1FtSFBoWmlKY2RWMzNlV05xRVJkSWkzdk1nU2RvYmwtclBrb3dEWTNjbnc4ZWtKOF9XaWZsc05NR0FZb2prdnNrbkFNY1JOdE1ON21XNy02dUluV2RXc000R3hMcXpt?oc=5",
+    "source": "Basic Tutorials",
+    "published": "Tue, 22 Dec 2026 14:09:20 GMT",
+    "discovered_at": "2026-12-23T06:14:16.481377+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "3bccc634324d12424ed24057",
+    "title": "Upcoming premium phones in January 2027: From Oppo Reno 17 to Xiaomi 18 Pro - The Financial Express",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORjZ3TFUzTDhkNlBKTmhiUDhWZ20wZmNuUUdxSHpKLWJ0R3N5WDJKQ01nRmY3WHdPNDkxdHkwUW51WEd3amZacGQwNzNSS0pDWV83eWZ0by1xOW1CbVNmbi01LTNnYjlBeDA5NXdUNVZ3M0dITW9rYUs3eklSbE40N1BIcDlTZFo4VThEZXY5d3dpOFZrMUpDRDVJQTVfdVU4THdLOXFoblc5bll6WklCTy1UMERNVDNtZmFEOTNvekVtaUlnSTRDRGV6elHSAdMBQVVfeXFMUGNtdHNuUXEwTlJNZW9VMTh2OXlmSHZwSlQ4ZWViQmlzNS1CVXBYeW5hSFVZci1SU3N0Y3lMUmE0cE1OSTFyanNFMzZyNU1nUWo1MERzYnAzZm1RMGVyNUJabjAtYVlZQTlBdTM3dnMxNC13Yy00T3BId1V3QVpLWV92dkZDOVB2TjU3dUtxcmlRNmNiSXRCdThUYXBoSmJ0cXEzQldJallYaEQxbnF1Q2tla3JSYnFZcGNsUnBLZng3UkcyWlNqM1drQ05QZ3p4WlFKYw?oc=5",
+    "source": "The Financial Express",
+    "published": "Wed, 23 Dec 2026 05:33:36 GMT",
+    "discovered_at": "2026-12-23T06:14:15.689023+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "3ddb908b8832d95ced82ffe6",
     "title": "AMD EPYC Venice vs Nvidia Vera: Why 2027’s CPU Race Is Really a Platform Fight - Windows Forum",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTS1FOUwxYjJnQTh4T3FPaC1LMjZXdDB6dDk3cFBOeTA2X3NUWkttVFRtVm5BTWhkN2RpMzdQOTdjODl6NzVrZldCSy1tQkJjYTdfRlFvaHBUc3hnTzNKc29QUUdtQlV0Qk94SmI3clRWYlM0QTFnd185dWhuYm9EOGtydE9WTWxfNXU1cVdBemV1a2M2NlFKZ2J2OWZ6RjZKQm9LMzJtMWFKWEpTOXg2OUJVc0U?oc=5",
