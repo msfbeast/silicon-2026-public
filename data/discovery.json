@@ -1,5 +1,93 @@
 [
   {
+    "id": "5e03d3dbdcaef37036272c61",
+    "title": "Infineon and Qualcomm team up on central car computers - Automotive World",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTkxZd3V5S293bUJkLW04Z051N0J6OG5QRklRUzRGczNpeFg1Q0ZoM1cwcUNNVFZWUUJsOWtweGNpWXBLS2RRY3psUHdsZEhDQ05pTmI5Y0lPaXlQb0k0TmNqSjdFRUlmem1VUjhUYWRWekw4SUxibjZPa2pscl9OSGFRTmJaNW1Yd0tkYVBZNG1sNFh4QVc0?oc=5",
+    "source": "Automotive World",
+    "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-26T22:01:29.957453+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "fd44c77efa80adf56d4602d6",
+    "title": "UNISOC Partners with Neoway and Genus to Deploy Smart Meters in India, Deepening Global Energy Digitalization - Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSTd1cnY3ZlpfU3c1eEJoWTRlQVpNWV9vdXpGTEtMbjFvWmFxeW1lV05GcmxPbWlHSWZkTlNHZ05WR0RvZ2NLY0RjYkVobHdMeUY5SmJiWld2SWNfcTMwZFo1ZGJXaWlPd1AxTGtBNDB2M3FTZ2pvSVdvSV9hcEszMW9VenFUUzMxdkMzcmtJbzVYWW5GRlU4M1dSVjBLa3F3Y3R2UGVsbXhqTVZfVnhYM0dTSGltWVJnejc1eEg4MEZOMDhaM2M1dm5QWFVieG1vcUhxTlV0UXM3bjdQdmVEQU5wT2szRW81X3daWk9uYzNLU1ZzUG5xaE1nbmhFenlCWHhGeWNCZzVTRjByVHBBc2RNcFlwbXpj0gGeAkFVX3lxTFA0bTlFM2xOQXRSSG5zcWpNTk9HalB6X3BpT2J1a2pJNGt0WjR6U2RONHdJWDJ2czNwZUI2aElXcTVrNzRsUk1KdHhSajJuemxsN0JlMDMzMk5FQ2M0Qk1GNEVFWUstUERvd0lCUXh2Wi1yWnV1VUR5dlZXdFJ6YW1aQXotTVJvWXdrSmpfblpqX0Z3cDd1a29PQ2JHUjc0b2xDVDcyZEtGbVhhaUpocnEwRGF5cWd3azZnYk5SenlPU1dMcVo1dkdCUGstVWdtWm5oRWFMT0xiempkb2s2bkttSnlFRm8tNzNaaWcteXZ3UjRtR2ZjT05UekxORUZYWXd2QXpheXdKUUNwdHdZV2I2XzV2SzhkY0I0ZC1aS1E?oc=5",
+    "source": "Business Standard",
+    "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+    "discovered_at": "2026-12-26T22:01:26.153338+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "65bbbf02526b3699cbe3278e",
+    "title": "Bringing Up Heterogeneous RISC-V on Allwinner SoCs Part 2 - Hackster.io",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUJ4c1FIZjdEYjJXR0NySWlOVHZJWkdiTFlFZl83ZUVYNzdQdTdvUmY0Mk44T0JGVGdkVmctTklJaWxWNzh5aUx1QlM2cEtpRUVoVHJGUW5TMEJrY01MUUR2aXpHT2NqM0diQmJiVUdvMUJwWUtxRllFc09vQ3VDTldNQTRKT3MxZ0xad1lzd0w1TXpMYzFrRGthVVJRUjQ?oc=5",
+    "source": "Hackster.io",
+    "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+    "discovered_at": "2026-12-26T22:01:26.153238+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "f22adccea0d529ab06328928",
+    "title": "HDMI 2.1 FRL Open-Source Patches Posted For Rockchip RK3576 and RK3588 SoCs - Phoronix",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sTzZTZHlNNGlKRlN6cUhoYXJlc3Vxd09SQzdoekZmRHFRODV5X01oQXlHaG12VndaRno2MUhoYjlYVUJHX05KR2loaXZ3RjNuekQ2OEdLNlpxTTFRbVRVYQ?oc=5",
+    "source": "Phoronix",
+    "published": "Wed, 23 Dec 2026 13:30:00 GMT",
+    "discovered_at": "2026-12-26T22:01:26.153134+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "f1bee4fe6d64e9866e11fabf",
+    "title": "OpenAI's new model designed a CPU core that's 5x faster than the reference - MakeUseOf",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTlMck1sUzdjVFg0NXdKdml5LVJnbDd0LUdET0ZLNTE4V1Z2TDFWUnE4ZHFKQVpCeEpqNThOUElCVmQ0V2dUclVQSXkzRHQzZ25rcUh1U2xyMGFRbDY4UEJSM01FT3lDd0V3eUNaUWJfUGwxWTU1Znh1ZHpvV192b25lVQ?oc=5",
+    "source": "MakeUseOf",
+    "published": "Tue, 22 Dec 2026 22:19:03 GMT",
+    "discovered_at": "2026-12-26T22:01:24.614097+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "af55579f3aae2f6b99a5d112",
+    "title": "OpenAI drops a bombshell, AI designs RISC-V CPU from scratch - 36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkWGdEQkdBQXVWbGFzeGMtSHdZUFNCZnltOS1VUmlYekFGOE5iTllmcXdJaHhhV0pxSEszZnhFZEJtV3dJUVUxVmNKeHZPTDhLRmJr?oc=5",
+    "source": "36Kr",
+    "published": "Tue, 22 Dec 2026 00:24:21 GMT",
+    "discovered_at": "2026-12-26T22:01:24.614014+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "5a9771c2bb287fca0a364837",
+    "title": "Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support - Phoronix",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkZGY2OUVqNkl3cGs4TV9VSkhqaTFPRW1ZU0h6bnI5UGcxclZCWXF0UlhCMzJRTkdkTEJMNzUyS2JUdHhSalVleWxIbWtkcHVjU3BaWGU1a002UQ?oc=5",
+    "source": "Phoronix",
+    "published": "Fri, 25 Dec 2026 13:08:00 GMT",
+    "discovered_at": "2026-12-26T22:01:24.613900+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "8c6429f7f78637d61ed63061",
+    "title": "AMD may release graphics RDNA 5 as part of the APU before the discrete RX 10000 graphics cards - GameGPU",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY0JDUzdTWmJ4anlIVGFReTdLX1c4dDU0S0YyMDVmbmRqT2xqaWk3N3VwQVdyU211RDVnQkt5dVljMERQTTRDNDRqT3A4MlZMcGg5c1ROcVJqU3JnYkt4dXhDUm9SRUZjQS02Z0FPcHhIZXNqX0E1Sl9sdHVsb1lsWjQ4N1AtVmQ3X3NRdEt5U0ExYU02NjczVXlzb0VLQno4b2lwNUYzZVFvVzNSY1FwaXIxVUxON1hzYTNocTBDaw?oc=5",
+    "source": "GameGPU",
+    "published": "Sat, 26 Dec 2026 01:45:00 GMT",
+    "discovered_at": "2026-12-26T22:01:21.859023+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "156a94ff2f3b9904e87a0af8",
     "title": "Qualcomm and HARMAN Collaborate to Advance Generative AI in Automotive - HARMAN International",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTm1oMEc0SWpQcnR1YThReHk1cHdoMEVlMk1LZ0hSX2lhYXRKUmpZMFRRVWRVU3NFV1dxbGRDdEdnLVFrbXJBMVNKZU9tejlTWnJPb1h4UTBGemZJaFFGOXZqR0FMMXhXTUxFdHRLM1ZIMkcxN3h0WE9ZZ01uX1VBNElvaW95V0dDREU1TTZleVh3a0pycDUybGNjMnh4MThwYU9leGJB?oc=5",
