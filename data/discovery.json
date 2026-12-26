@@ -1,5 +1,82 @@
 [
   {
+    "id": "a7157948dcbdd73fa8afc1ef",
+    "title": "InCore raises Series A to build full-stack RISC-V and AI chip IP - Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSlp1Yl9iMFJQbldobUxUWUJ2VG5laGpmZG1LUEtLQ25wY0NFYW9VZVljNTh4V1VMVDI1aW1LeFowQWNMN0lKZUdiOFgzOGNzOE9FOGNza3BRdVNIX3dEMXFjVUxVYmptODh4enpncXdqZjhINEFTRFZrRW9FTFdxQ1VMc3ZReDdMajlaOGg1dHR5SVNKdXJZMlJOVUEtUEk?oc=5",
+    "source": "Dealroom",
+    "published": "Thu, 17 Dec 2026 06:31:17 GMT",
+    "discovered_at": "2026-12-26T06:11:28.517956+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "0ab44155c28098c540f34911",
+    "title": "Jim Keller's RISC-V AI chip startup acquisition talks - Startup Fortune",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDhfUHE4UkJ1RDNlQnhOdDFKbE9Tbk83RVhITkttRVNBUWlBZjNFV3VPeDE0ZTFFZm1HbzBpMFVYb2h0dlZDdXV1Vlg0WExvM0w5YjJsOVZaSmFUVGZNdGdQNDlQOHhwT3NjSkdYYm45X3JFODVmOGpzNkY5NHNhYUdCa0pvR1VSRXlHX0Z3?oc=5",
+    "source": "Startup Fortune",
+    "published": "Fri, 25 Dec 2026 18:01:31 GMT",
+    "discovered_at": "2026-12-26T06:11:28.517754+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "b3cc1f44f0b34e3deca47189",
+    "title": "M5Stack updates Stamp-P4 module with 400MHz RISC-V processor - LinuxGizmos.com",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWZrekI2LUtkajN1UmxZR2NDWV9ySENQNnViV1NRal83Z25SVzVySkVPMnpfMUVEdnc4NHJrMjhCNWxEQ0gwSHFNRVUtSDdhRVVnRnJUVHRBQ3FXWGRkY2hIbTZXaDJrZG9ESzl1TTB1cFVrQ1lVdG5ra3RSZ0poQ1JvbkwxM2RibzVUM0V3?oc=5",
+    "source": "LinuxGizmos.com",
+    "published": "Fri, 25 Dec 2026 19:08:04 GMT",
+    "discovered_at": "2026-12-26T06:11:28.517619+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "96b25da183e0956a4f7e6c76",
+    "title": "AI Inference Is Reshaping the Chip Landscape: Mizuho Sees ASIC Shipments Overtaking GPUs Next Year, With Broadcom the Biggest Winner - WEEX",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYmpLTnZlTV9wMlNrLUtfWDlTdjc3ODZhcDNnLWQ0MS11RjM3WE1xZXlrdVJWSVpmX19qcXhJa3FLV0RjQTZwbEo2RUY3a3RUMkltalFBc20xOXh5RWxWUTZJTEZQa0NZbDN0UGptRGxYYWM3UzNTdnZVel96QUhCci1JVjN5ZnduTTlrTGRvcTk4aVU3TTJEektpMjY0Unkyb3FBdVpUUVZsTkJIeF9RektwNDRmVDNnR2VwU3JHY0xMRE95RnlvZi1Pcms4MVQxd2hqVmtfUUVydW8yQmpkTXlOc1hGUWloVVhzYjFTbGNyOEkzZy1ROVJnXzN4ZTFlVnVTdkNZRkVBTndEMllhX3Q3bm4wTlU?oc=5",
+    "source": "WEEX",
+    "published": "Fri, 25 Dec 2026 18:49:48 GMT",
+    "discovered_at": "2026-12-26T06:11:27.589245+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "672eefcb3ddbef871c113dd8",
+    "title": "AI Inference Shifts to Custom Chips: Mizuho Expects ASIC Shipments to Surpass GPUs for First Time in 2027, With Broadcom the Biggest Winner - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mQmp3bC1fUjR1eHZNOHhORlhLWXBFR0llZHdrMjJTUjZ5WGNRUXM0T29JT3k0azdVdVZqeWtPRVljREpab2w2Y3E1U0RWU0FfX29SYkxhODdZaER0VXFha2c5TVdSbEFmS3BiRXBXbE13OXY0dXc?oc=5",
+    "source": "BigGo Finance",
+    "published": "Fri, 25 Dec 2026 18:25:00 GMT",
+    "discovered_at": "2026-12-26T06:11:27.589192+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "7350ba11b1cb13594094f329",
+    "title": "Apple M6 Mac mini and M5 Ultra Mac Studio announced - Tbreak UAE",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QblhvRk5vNm5CTWlfdG9uYnFZQjZwMFBrNkdPR2RZNTI3Z3RQU3RqcEZsM0o0UG5VLV9zbGQ4dE5xb0pHb0dVeWRsZGdMdHBTUXRDcEwyNFluajJsbFpON2E4Qk5Vb2J4TXBfZlVmUEhZZld2cHc?oc=5",
+    "source": "Tbreak UAE",
+    "published": "Mon, 21 Dec 2026 20:41:20 GMT",
+    "discovered_at": "2026-12-26T06:11:21.007373+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "053afa9013c9bef7083d03c0",
+    "title": "2027 Android flagships may cost painfully more thanks to Qualcomm's pricey Snapdragon chips - Digital Trends",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbUoyZUZwZVFrREFYZ3EyNk90RDc5TENKdjhKTi1qNU11OEZtak1ZSkhaLTFiNGVrMm1SdV9JUGJlU3lHOGIyWTFKOFpEdTNsZVV2YjZtVmRhNFBBTlNVeXJ6Y0tZbnhCOXpLN1lRcVJFdzAtN1VvZXJoaUNXdG9FMXJSYXpGWVZWMjktSzZsc04tQXJuYl9NMkhWVWRFU0RvaE9xajNWcWtsZ093ZlVuOVEyak03YTQ1RkxHQjdzWEdlRUw4V01WSm1YYjY?oc=5",
+    "source": "Digital Trends",
+    "published": "Sun, 20 Dec 2026 07:04:05 GMT",
+    "discovered_at": "2026-12-26T06:11:19.390179+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "bdd219a1330d26feb33d4f53",
     "title": "Ives: Google TPUs Turn Merchant Silicon, $400 Target - shattered.io",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3VfWi0yMEY3Qy10aWE3NnNiMi0xQlFNa0xUUGdUV3hySUpLUzNjN3Q4dVIxX05qdk1nLUZ1SnFXREhhZUtLWXZUZUFKWlNIYnBNQUpwZVNLMnZ2SFFleVdjVEg4SGhNbXl0dlFTdERTMWtsdjh3cGlKYW5lVHJ3RjNqV1FRQQ?oc=5",
