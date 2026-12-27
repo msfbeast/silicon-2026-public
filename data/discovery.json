@@ -1,5 +1,93 @@
 [
   {
+    "id": "b4d42787a5c98442ed03ccae",
+    "title": "HiRain to start mass producing ADAS solution based on Mobileye’s EyeQ™6 chip - Gasgoo",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOODllNEFGcUFkbXdrOE1pNjlQSjdra1ZKNFRvcG53WjJTZVpkOFJ3MWptdGw3TkRBck9xN0ViejdudmtSRTA2R0EtTkhVOFg0WTFDVTYxTjJaVWR2OENPUzlLYjRlZ082d2dhcWpQcFhpLWZOaFM2enpRaEN1R3FpVDZNdTNFTDJlVkxDMVJEaFBmN1ZtTVRKYk42VW1ZNnZVX1FsWDdmbzUzdXRpMVBhS3R1dEFjVW1GemptUVVRSVBwSnM?oc=5",
+    "source": "Gasgoo",
+    "published": "Mon, 22 Jan 2024 08:00:00 GMT",
+    "discovered_at": "2026-12-27T05:58:47.207213+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a52a5af1caede4fe4304da71",
+    "title": "Better Buy: Mobileye vs. Ambarella - Nasdaq",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLZkJBNWdCc0xYeVhTa0RfNDlMREJ3cUZic0p2TVVCY0pGQTBJYTlUQVpwZUppMGk4THc4RVp4Uld1Z2twOEd2SHI4eEl2djdIU2VzRjVmbUpXeVBkal9pSlhnZGFWbTVSRnJkdU5WWmg1b05y?oc=5",
+    "source": "Nasdaq",
+    "published": "Thu, 01 Jun 2023 07:00:00 GMT",
+    "discovered_at": "2026-12-27T05:58:47.207145+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "ea3a1648e2810186b391a051",
+    "title": "AMD EPYC 9006 Venice: 256 Cores, PCIe Gen6 [2026] - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qdklhbTgyejc5UmduM1pRWk1iUHFlend0dVBpa3B5bHFncDh5cTlfQ3VkbEZTd190UWpwSWdibnNVVU1PZkMwaGI0eVZ0bUNwcjBURzhSanpwRExJU19vTzQxY3kyMlNCZDJHTDJsc0NSbmlyTEVxclBfeC1oZw?oc=5",
+    "source": "shattered.io",
+    "published": "Thu, 12 Nov 2026 11:12:00 GMT",
+    "discovered_at": "2026-12-27T05:58:46.007220+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "ac8e67359f1988572b1b9f43",
+    "title": "Huawei's HiSilicon unveils Hi3322V RISC-V chip for smartwatches - عرب هاردوير",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMRkJ1RVprVGg2WmxCNVJZN2JjNWVDZGE4VWZJVl93dVJyQlFodWNkSDVxRXV3V3FRdVJkSDItQjdVNDFLSktuT1h1NERlNXQzbVlTZlZudzZmcXEyQVFMSGluWktFSlJhVlc4TzMzSll2Zk5CdklLbw?oc=5",
+    "source": "عرب هاردوير",
+    "published": "Sat, 26 Dec 2026 12:08:28 GMT",
+    "discovered_at": "2026-12-27T05:58:42.806607+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "f5d47e61e5650601f7c00cfb",
+    "title": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance - NoobFeed",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VUF3VnZ3dzZ1TVpWeW1KV2lkTl9rZm5fcWpINDdQWk53MHoyTTFaS1llX0RXWWo5a1N1Y2ZHODRvOWc4WU5PWkxoYmpDakdibGpOSEE5QnhSaE5WMExIOHpuVFVSdTFpQWc?oc=5",
+    "source": "NoobFeed",
+    "published": "Sat, 26 Dec 2026 23:20:44 GMT",
+    "discovered_at": "2026-12-27T05:58:40.427121+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "a7606c2b1dc9973dcf8629f1",
+    "title": "Renting One Nvidia Rubin Chip for 5 Years Costs $298,000 - FourWeekMBA",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EZEt5ZUs3V3YwOVFNQkZwZjJ1Y0pvMndMcS1ZemUzWXFaaDlDTmpLYjZMQkpvbXFNMEV3YXpLaTVUZGtiN2lza0M3dEdVZENZWGtQNlY2SmF4bGE4Qk9fMkxZUjRfbjAtcWJ0TnJaY0lvY0E?oc=5",
+    "source": "FourWeekMBA",
+    "published": "Sat, 26 Dec 2026 15:13:03 GMT",
+    "discovered_at": "2026-12-27T05:58:40.426877+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "23603e1483d387091f470e4f",
+    "title": "RTX Spark Laptop vs M5 Pro: 2,604 vs 3,690 Single-Core - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVFqWEFRTXhsTEYwcU1QeUYwVHZjdDc4a1EyNlZJZFhDWlVPM0VRSUd6OW5PUnVuZXhoVU5VZWV5ME5kX0hYLTJxOVdZUGc0cXNHNkFUUmhlUjRzaVl5QmxxSzRjOFBnMHhwSWswN3paYV9YMnhWem5sSVBEQl90eFNQdUE?oc=5",
+    "source": "shattered.io",
+    "published": "Sun, 27 Dec 2026 04:38:44 GMT",
+    "discovered_at": "2026-12-27T05:58:36.900983+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
+    "id": "99b3411c47ac527039ce95e5",
+    "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware - Phoronix",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVa2ROZ0VOTmU1VDUybVlHaXV6Q3JWbm5hWnE4TFFHTTBNYW84RmY4UzVyUVVNMGdKTlFWd3RnTVY2eUx2RkNxOEdFR055c2c1Y1dGSzlfbm9lM1hQbnpub2lWUDJHQQ?oc=5",
+    "source": "Phoronix",
+    "published": "Sat, 26 Dec 2026 14:39:00 GMT",
+    "discovered_at": "2026-12-27T05:58:35.724034+00:00",
+    "status": "Unreviewed discovery",
+    "source_tier": "E",
+    "duplicate_of": ""
+  },
+  {
     "id": "5e03d3dbdcaef37036272c61",
     "title": "Infineon and Qualcomm team up on central car computers - Automotive World",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTkxZd3V5S293bUJkLW04Z051N0J6OG5QRklRUzRGczNpeFg1Q0ZoM1cwcUNNVFZWUUJsOWtweGNpWXBLS2RRY3psUHdsZEhDQ05pTmI5Y0lPaXlQb0k0TmNqSjdFRUlmem1VUjhUYWRWekw4SUxibjZPa2pscl9OSGFRTmJaNW1Yd0tkYVBZNG1sNFh4QVc0?oc=5",
